@@ -1,14 +1,22 @@
 # java-list
 
-java-list is an email newsletter and mailing-list application (Java / Spring Boot + React), in the same vein as [phpList](https://www.phplist.org/): lists, campaigns, send, unsubscribe, and delivery ops.
+**java-list** is open-source **email newsletter and mailing list software** — a self-hosted alternative to [phpList](https://www.phplist.org/). Build subscriber lists, compose and send campaigns, handle unsubscribes and bounces, and run delivery from your own SMTP and IMAP. Stack: **Java 21 / Spring Boot** backend and a **React** operator UI.
 
 App code lives in `mailer/` (backend + SPA). Orchestration is root `compose.yaml`.
 
-## Status
+## Features
 
-Working V1 mailer on Compose: MariaDB + Flyway, JWT admin UI, catalogs (sending paths, bounce mailboxes, footers), lists/members, campaigns (compose → queue → send → opens), unsubscribe/consent, bounce poll/process, Mail-to-Send (MTS), ops/audit attention, and encrypted reversible secrets (SMTP/IMAP passwords, MFA seed) with versioned keys.
+- **Mailing lists & subscribers** — Create lists, import members in bulk, search the member directory, and track per-subscriber send, bounce, and open history.
+- **Email campaigns** — Compose HTML/text newsletters with attachments, queue and send to one or more lists, pause/resume/requeue, retry failures, and track unique and total opens.
+- **Unsubscribe & consent** — One-click unsubscribe links and List-Unsubscribe headers; subscribers leave only the lists in that campaign.
+- **Bounce handling** — Poll IMAP bounce mailboxes, correlate hard/soft bounces to recipients, disable bad addresses, and retain processed bounce history with configurable cleanup.
+- **Mail-to-Send (MTS)** — Turn authorized inbound email into queued list campaigns; manage inboxes, sender grants, drop log, and domain blocks.
+- **Sending paths & catalogs** — Configure SMTP paths (TLS/SSL, VERP), shared footers, and a notice path for admin alerts; test connections before you send.
+- **Roles & security** — Admin, list manager, and list sender roles with list grants; JWT sign-in; optional MFA; encrypted SMTP/IMAP passwords and MFA seeds with versioned key rotation.
+- **Ops & audit** — Attention inbox for failures, activity and audit logs, queue/bounce processing logs, and admin notice emails when configured.
+- **Self-hosted & Docker-ready** — One `docker compose up` with MariaDB + Flyway, or run the app image against your own database.
 
-Default login after empty DB install: `admin@example.com` / `changeme` (override with `MAILER_BOOTSTRAP_*`). That seeded Admin has **Receive Notification Emails** off until you opt in (dummy address).
+Working V1 on Compose. Default login after empty DB install: `admin@example.com` / `changeme` (override with `MAILER_BOOTSTRAP_*`). That seeded Admin has **Receive Notification Emails** off until you opt in (dummy address).
 
 Stack pins: **Java 21**, **Spring Boot 4.1.2**, **MariaDB 12.3.3**.
 
