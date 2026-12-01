@@ -8,7 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Sending path return-path email
@@ -52,16 +52,19 @@ Admin can set an optional **Return-Path email** on a Sending Path. When present,
 
 - Story #1: Sending paths catalog tracer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceEventsControllerTest.java
-- Matched in: mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
+- mailer/src/main/resources/db/migration/V36__sending_path_return_path.sql
+- mailer/src/main/java/com/listmailer/smtp/JavaMailSmtpAdapter.java — envelopeFrom from Return-Path
+- mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
+
 ## References
 
 - parent — `epic-catalogs-parameters.md` R1 (sending paths)

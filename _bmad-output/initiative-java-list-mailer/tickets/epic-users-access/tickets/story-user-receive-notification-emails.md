@@ -8,7 +8,7 @@ after: [2]
 hitl: false
 risk: low
 refined: true
-status: built
+status: done
 ---
 
 # User receive notification emails preference
@@ -44,13 +44,15 @@ The auto-seeded bootstrap Admin (`MAILER_BOOTSTRAP_EMAIL`, default `admin@exampl
 
 - Story #2: Roles Admin List manager List sender (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/noticemail/AdminNoticeMailTest.java
-- Matched in: mailer/src/test/java/com/listmailer/users/InstallAdminConfigTest.java
+- mailer/src/main/resources/db/migration/V43__user_receive_notification_emails.sql — bootstrap admin off
+- mailer/src/main/java/com/listmailer/noticemail/AdminNoticeMail.java — filters Admins
+- mailer/frontend/src/UsersPages.jsx — toggle on Users + My Account

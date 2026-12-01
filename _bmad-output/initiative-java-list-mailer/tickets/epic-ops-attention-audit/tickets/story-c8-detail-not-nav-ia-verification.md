@@ -8,7 +8,7 @@ after: [2, 3]
 hitl: true
 risk: low
 refined: true
-status: todo
+status: done
 ---
 
 # C8 detail-not-nav IA verification
@@ -74,15 +74,18 @@ Verify **C8 detail-not-nav** against Clearwater UX: **List**, **Member**, **Camp
 - Story #3: Append-only Audit with Campaign status events (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- No automated C8 detail-not-nav verification test found
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Sidebar exists but story asks for IA verification suite
+- mailer/frontend/src/navConfig.test.mjs — C8 forbidden detail labels
+- mailer/src/test/java/com/listmailer/ops/NavIaC8Test.java
+- mailer/frontend/src/navConfig.js — indexes/tools only sidebar
 
 ## References
 

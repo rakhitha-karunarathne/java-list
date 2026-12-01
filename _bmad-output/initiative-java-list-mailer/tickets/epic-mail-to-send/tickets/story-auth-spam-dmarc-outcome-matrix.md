@@ -93,16 +93,20 @@ Mail-to-send evaluates authorized and stranger mail in a fixed order: SPF/DKIM/D
 
 - Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- AC4 strictest threshold across global/mailbox/sender/list not implemented (single spamThreshold())
+- AC10 full table-driven GreenMail fixture matrix not present beyond four unit tests
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/mts/MtsGateServiceTest.java
-- Matched in: mailer/src/main/java/com/listmailer/mts/MtsGateService.java
+- mailer/src/main/java/com/listmailer/mts/MtsGateService.java — DMARC fail, spam skip, cross-inbox matrix
+- mailer/src/test/java/com/listmailer/mts/MtsGateServiceTest.java — partial fixture cases
+- No per-mailbox/per-list strictest spam threshold wiring found
+
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

@@ -46,15 +46,20 @@ Operator **From-domain Issues** surface (list open issues, clear) visually and n
 
 - Story #1: MTS inbox detail senders and mappings UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Issues table omits resolution (held vs deleted) and timestamp columns required in AC
+- Distinct styling relies mainly on labels/hints not separate chrome
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/OpsMtsPages.jsx
+- mailer/frontend/src/OpsMtsPages.jsx — IssuesPage title/distinct copy, /from-domain-issues, clear
+- mailer/frontend/src/OpsMtsPages.jsx — DropLogPage separate surface
+- mailer/src/main/java/com/listmailer/mts/MtsAdminController.java — issues + drop-log APIs
+
 ## References
 
 - parent — epic-frontend-ops-mts.md

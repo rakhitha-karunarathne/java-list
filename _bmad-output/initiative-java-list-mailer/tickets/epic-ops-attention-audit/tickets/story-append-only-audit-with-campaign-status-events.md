@@ -94,15 +94,18 @@ Complete the single **append-only Audit** log: durable, immutable rows for opera
 - Story #1: Ops Logs complete with retention tracer (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Audit package / campaign status audit events
+- mailer/src/main/java/com/listmailer/ops/AuditService.java and AuditRetentionJob.java
+- mailer/src/main/java/com/listmailer/campaigns/CampaignsController.java — campaign.queue/stop/requeue/list_added audit
+- mailer/src/main/java/com/listmailer/campaigns/CampaignSendService.java — campaign.finished audit
 
 ## References
 

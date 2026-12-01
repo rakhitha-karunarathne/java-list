@@ -59,15 +59,18 @@ Reversible credentials (Sending Path / Bounce / MTS passwords, MFA TOTP seed) li
 - Story #7: Sending path return-path email (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- mailer secrets package / SecretsAdminController present
+- mailer/src/main/resources/db/migration/V40__encrypted_secrets_schema.sql
+- mailer/src/main/java/com/listmailer/secrets/SecretStore.java
+- mailer/frontend/src/CatalogPages.jsx — /api/secrets/rewrap UI
 
 ## References
 

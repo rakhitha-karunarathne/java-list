@@ -54,16 +54,19 @@ Bounce mailboxes index → detail (IMAP host/port/creds, poll interval, enabled)
 
 - Story #1: Sending paths and Footers index-detail UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Poll interval default 15 called out in AC; form uses fieldHelp default from UX not re-verified here
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/CatalogPages.jsx
-- Matched in: mailer/frontend/src/ConnectionTest.jsx
+- mailer/frontend/src/CatalogPages.jsx — BounceMailboxesPage, NoticePathPage
+- mailer/src/main/java/com/listmailer/catalogs/BounceMailboxesController.java — bounce-mailbox API
+- mailer/frontend/src/FeaturePages.jsx — routes bounce-mailboxes, notice-path
+
 ## References
 
 - parent — epic-frontend-catalogs.md

@@ -112,15 +112,18 @@ UI label everywhere: **Embed images in message**. Help text must explain in plai
 
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- InlineImagePlanner.java + CampaignSendService.planOutbound
+- mailer/src/main/resources/db/migration/V42__embed_images.sql
+- mailer/src/main/java/com/listmailer/campaigns/InlineImagePlanner.java — CID vs /dl planning
+- mailer/src/test/java/com/listmailer/campaigns/InlineImagePlannerTest.java and mailer/src/test/java/com/listmailer/mailbox/MimeBodyParserTest.java
 
 ## References
 

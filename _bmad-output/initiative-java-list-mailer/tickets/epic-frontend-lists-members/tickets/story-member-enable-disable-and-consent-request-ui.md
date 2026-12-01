@@ -51,16 +51,19 @@ Member detail actions: global enable/disable with confirm per product rules; req
 
 - Story #2: Members searchable index and detail UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Enable/disable/consent actions always shown on Member detail; no hide when caller lacks manage grant (API 403 only)
 
 ### Evidence
 
-- Matched in: mailer/frontend/README.md
-- Matched in: mailer/frontend/src/CatalogPages.jsx
+- mailer/frontend/src/ListsMembersPages.jsx — disable/enable confirm, consent-clear-unsub
+- mailer/frontend/src/consentCopy.js + consentCopy.test.mjs — honest notice-path copy
+- mailer/src/main/java/com/listmailer/members/MembersController.java — manage grant on mutations
+
 ## References
 
 - parent — epic-frontend-lists-members.md

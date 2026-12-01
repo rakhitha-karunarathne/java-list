@@ -8,7 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
-status: done
+status: built
 ---
 
 # Members searchable index and detail UI
@@ -49,15 +49,18 @@ Sidebar **Members** searchable index; row → Member detail with enabled status 
 - Story #1: Lists index detail and bulk add UI (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- LM vs Admin PII scope not covered by dedicated FE tests (backend MembersController scope)
 
 ### Evidence
 
-- Members frontend pages present
+- mailer/frontend/src/ListsMembersPages.jsx — search input, detail memberships, deep-link hooks
+- mailer/frontend/src/membersSearch.js + membersSearch.test.mjs — API query path
+- mailer/frontend/src/emptyHint.js — members empty-state copy
 
 ## References
 

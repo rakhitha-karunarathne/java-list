@@ -69,16 +69,18 @@ Today `bounce_events` are persisted by poll/correlate/process but there is **no 
 - Story #4: Daily hard soft bounce process (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- Index loads all rows then filters in memory (shortcut in controller); may need DB predicates at scale
 
 ### Evidence
 
-- mailer/src/main/java/com/listmailer/bounce/BounceEventsController.java
-- mailer/src/test/java/com/listmailer/bounce/BounceEventsControllerTest.java
+- mailer/src/main/java/com/listmailer/bounce/BounceEventsController.java — GET /api/bounce-events index + detail, role scope
+- mailer/src/test/java/com/listmailer/bounce/BounceEventsControllerTest.java — filters and LM scope
+- mailer/frontend/src/OpsMtsPages.jsx — consumes /api/bounce-events
 
 ## References
 

@@ -8,7 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: low
 refined: true
-status: done
+status: built
 ---
 
 # Parameters Admin page UI
@@ -46,15 +46,18 @@ Admin **Parameters** page: each key as stacked label → control → always-visi
 - External/ref: epic-frontend-shell
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- Non-Admin direct URL to Parameters not blocked in router (relies on nav hide + API 403)
 
 ### Evidence
 
-- Parameters admin UI present
+- mailer/frontend/src/CatalogPages.jsx — ParametersPage stacked label/FieldDesc/description per key
+- mailer/frontend/src/navConfig.js — parameters adminOnly + system section
+- mailer/src/main/java/com/listmailer/catalogs/ParametersController.java (via /api/parameters)
 
 ## References
 

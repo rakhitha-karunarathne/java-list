@@ -8,7 +8,7 @@ after: [8]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Admin notice Queue Processed
@@ -42,12 +42,15 @@ When a send-queue drain run finds pending work, email every **enabled Admin** wi
 - Story #8: Queue Sending Log (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Admin notice email for Queue Processed may be incomplete
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Admin notice stories clustered; verify each template/trigger
+- mailer/src/main/java/com/listmailer/campaigns/CampaignSendService.java — notifyQueueProcessed + Queue Processed
+- mailer/src/main/java/com/listmailer/noticemail/AdminNoticeMail.java — receive_notification_emails filter
+- mailer/src/test/java/com/listmailer/campaigns/CampaignSendServiceTest.java — verifies notice

@@ -8,7 +8,7 @@ after: [5]
 hitl: true
 risk: medium
 refined: true
-status: todo
+status: built
 ---
 
 # Frontend Clearwater end-to-end walkthrough suite
@@ -42,15 +42,20 @@ Closing gate for frontend epics: documented walkthrough (and light automated che
 - Story #9: Delete MTS inbox (cascade) and confirm all destructive deletes (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- No dedicated Clearwater walkthrough e2e suite found under mailer/
+- Checklist still notes Bounce Log stub; Bounce Messages now implemented — artifact needs refresh
+- List-sender session and Queue/test-send against GreenMail not exercised in recorded pass
+- No docs/ walkthrough duplicate (artifact under tickets only)
 
 ### Evidence
 
-- Searched for playwright/cypress/walkthrough suite
+- _bmad-output/.../walkthrough-fe-5-6-pass-fail.md — committed checklist artifact
+- mailer/frontend/src/feWalkthrough.test.mjs — nav/MainView smoke assertions
+- mailer/frontend/src/navConfig.test.mjs — role nav + C8 labels
 
 ## References
 

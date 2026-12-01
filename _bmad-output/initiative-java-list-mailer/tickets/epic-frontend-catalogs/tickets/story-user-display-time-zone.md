@@ -8,7 +8,7 @@ after: [10]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # User display time zone (My Account + client timestamps)
@@ -49,16 +49,19 @@ Each user picks a **display time zone** on My Account. The SPA shows every times
 
 - Story #10: My Account self-service (password and MFA) (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Deferred: full IANA dropdown without search; brief UTC flash before load (noted in story review)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/users/MeAccountControllerTest.java
-- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
+- Story Dev Agent Record — users.time_zone, GET/PUT /api/me/time-zone
+- mailer/frontend/src/UsersPages.jsx — My Account Time Zone card
+- mailer/frontend/src/TimeZone.jsx + formatWhen.js + formatWhen.test.mjs — client timestamps
+
 ## References
 
 - parent — epic-frontend-catalogs.md

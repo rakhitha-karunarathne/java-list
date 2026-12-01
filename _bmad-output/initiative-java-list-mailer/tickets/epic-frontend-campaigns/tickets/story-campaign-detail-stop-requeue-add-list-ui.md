@@ -52,16 +52,20 @@ Campaign detail: status badge, sent/open stats as API returns, **Stop**, **Reque
 
 - Story #1: Campaigns index and status filter UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- No UI gate/helper disabling Requeue on Finished until a new list is attached (API enforces; errors only on click)
+- fieldHelp.addList does not explain Finished requeue new-list-only behavior
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/CampaignPages.jsx
-- Matched in: mailer/frontend/src/campaignStatus.js
+- mailer/frontend/src/CampaignPages.jsx — Stop/Requeue/Add List, sent/open stats from API
+- mailer/src/main/java/com/listmailer/campaigns/CampaignsController.java — stop/requeue/add-list endpoints
+- mailer/src/main/java/com/listmailer/campaigns/CampaignSendService.java — Finished requeue needs added list
+
 ## References
 
 - parent — epic-frontend-campaigns.md

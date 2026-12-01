@@ -8,7 +8,7 @@ after: [1, 2, 3, 4]
 hitl: false
 risk: low
 refined: true
-status: todo
+status: built
 ---
 
 # Refactor sweep
@@ -36,16 +36,19 @@ Share index/detail table patterns and Used By component across catalog pages. No
 - Story #4: Users index detail and Security MFA panel (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Cleanup-only after sibling stories in this frontend epic
-- No separate implementation scope until siblings settle
+- No story completion notes; sweep scope (shared table patterns) only partially centralized
+- Blocked/dep: catalog pages stories 1–4
 
 ### Evidence
 
-- Refactor sweep leaf; wait on epic siblings
+- mailer/frontend/src/catalogUi.jsx — shared Used By / delete-blocked
+- mailer/frontend/src/RecordTable.jsx — shared index/detail tables
+- mailer/frontend/src/CatalogPages.jsx — still page-specific forms
 
 ## References
 

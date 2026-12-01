@@ -8,7 +8,7 @@ after: [12]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Admin notice Campaign Queued
@@ -40,12 +40,15 @@ When a campaign transitions to **Queued**, email every enabled Admin with Receiv
 - Story #12: Admin notice Queue Processed (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Admin notice email for Campaign Queued may be incomplete
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Admin notice stories clustered; verify each template/trigger
+- mailer/src/main/java/com/listmailer/campaigns/CampaignSendService.java — Campaign Queued notice on queue
+- mailer/src/test/java/com/listmailer/campaigns/CampaignSendServiceTest.java
+- mailer/src/test/java/com/listmailer/campaigns/CampaignSendingPathOverrideTest.java

@@ -53,16 +53,20 @@ Admin **Users** index → User detail (email, role, enabled, list grants). **Sec
 
 - Story #3: Parameters Admin page UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Last-Admin demote/disable: errors surface via onError but no dedicated guard copy
+- HITL UX sign-off not recorded in story Dev Agent Record
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/CatalogPages.jsx
-- Matched in: mailer/frontend/src/FeaturePages.jsx
+- mailer/frontend/src/UsersPages.jsx — index/create/detail, SecurityMfaPanel, MfaQr
+- mailer/frontend/src/mfaQr.js + mfaQr.test.mjs — QR rendering
+- mailer/frontend/src/navConfig.test.mjs — no MFA sidebar destination (C8)
+
 ## References
 
 - parent — epic-frontend-catalogs.md

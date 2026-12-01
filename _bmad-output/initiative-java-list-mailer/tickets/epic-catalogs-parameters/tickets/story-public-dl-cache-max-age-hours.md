@@ -8,7 +8,7 @@ after: [5]
 hitl: false
 risk: low
 refined: true
-status: built
+status: done
 ---
 
 # Public /dl cache max-age hours parameter
@@ -44,12 +44,15 @@ Public campaign image downloads at `/dl/{campaignId}/{filename}` send `Cache-Con
 - Story #5: Parameters Admin UI descriptions and seeds (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Confirm Parameters key + Cache-Control on /dl use max-age hours
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Cache-Control / dl paths present; parameter wiring needs confirm
+- mailer/src/main/java/com/listmailer/kernel/ports/ParameterKeys.java — PUBLIC_DL_CACHE_MAX_AGE_HOURS
+- mailer/src/main/java/com/listmailer/campaigns/PublicDlController.java — Cache-Control max-age
+- mailer/src/test/java/com/listmailer/campaigns/PublicDlControllerTest.java

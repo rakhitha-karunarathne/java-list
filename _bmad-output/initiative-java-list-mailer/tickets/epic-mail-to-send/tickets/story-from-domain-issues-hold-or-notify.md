@@ -75,16 +75,20 @@ When a substitute From domain does not match the List’s Sending-path From doma
 
 - Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Preferred IMAP hold folder per sender not implemented (comment: V1 delete-and-notify only)
+- revalidateForSendingPath logs rematch but does not open Issues for affected senders inline
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
-- Matched in: mailer/src/test/java/com/listmailer/mts/MtsCatalogReferenceTest.java
+- mailer/src/main/java/com/listmailer/mts/MtsFromDomainService.java — Issues separate from drops; DELETED_NOTIFY fallback
+- mailer/src/main/java/com/listmailer/mts/MtsFromDomainIssueEntity.java — persisted issues
+- No IMAP hold-folder move/create under mailer/src/main/java/com/listmailer/mts/
+
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

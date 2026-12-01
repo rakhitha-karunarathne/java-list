@@ -8,7 +8,7 @@ after: [1]
 hitl: false
 risk: low
 refined: true
-status: built
+status: done
 ---
 
 # Collapsible nav categories; Campaigns before Lists
@@ -40,13 +40,15 @@ Operator sidebar categories become collapsible. **Campaigns** appears **before**
 
 - Story #1: Clearwater shell and role-aware sidebar tracer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Collapse state not persisted across sessions (explicitly out of scope in story)
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/App.jsx
-- Matched in: mailer/frontend/src/CampaignPages.jsx
+- mailer/frontend/src/navConfig.js — section order + NAV_DEFAULT_OPEN
+- mailer/frontend/src/Shell.jsx — collapsible sections, expand active section on navigate
+- mailer/frontend/src/navConfig.test.mjs — order, default-open, C8 forbidden labels
