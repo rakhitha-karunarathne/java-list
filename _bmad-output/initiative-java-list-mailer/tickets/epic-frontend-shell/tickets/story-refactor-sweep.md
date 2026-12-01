@@ -8,6 +8,7 @@ after: [1, 2]
 hitl: false
 risk: low
 refined: true
+status: todo
 ---
 
 # Refactor sweep
@@ -26,6 +27,24 @@ Cleanup-only: extract nav config, shared layout components, token CSS variables.
 
 - No DESIGN token changes except bug fixes.
 - Out: feature pages for other FE epics.
+
+
+## Dependencies
+
+- Story #1: Clearwater shell and role-aware sidebar tracer (same epic)
+- Story #2: Sign-in and MFA step-up UI (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `todo`_
+
+- Cleanup-only after sibling stories in this frontend epic
+- No separate implementation scope until siblings settle
+
+### Evidence
+
+- Refactor sweep leaf; wait on epic siblings
 
 ## References
 

@@ -40,3 +40,17 @@ Each processing log has its own keep-count Parameter, default 5000, and its age 
    **When** the update runs
    **Then** that value becomes 30
    **And** a stored age other than 90 is left unchanged
+
+## Dependencies
+
+- Story #10: Enable or disable each processing log (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

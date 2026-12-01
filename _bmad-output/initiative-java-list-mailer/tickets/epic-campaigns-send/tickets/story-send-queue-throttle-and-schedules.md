@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Send-queue throttle and schedules
@@ -59,6 +60,20 @@ Lists and Campaign actions only enqueue work; a system send-queue processor deli
 - Must not change: dedupe rules, Stop holding unsent rows, or Requeue enqueue semantics (story 4).
 - Must not change: open-pixel async handling or blob `/dl` serving (stories 5 and 8).
 
+
+## Dependencies
+
+- Story #1: Compose Draft queue GreenMail tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

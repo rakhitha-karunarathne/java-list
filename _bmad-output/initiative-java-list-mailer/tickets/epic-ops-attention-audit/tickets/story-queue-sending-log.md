@@ -48,3 +48,17 @@ Admins get a Queue Sending Log of queue drain activity: process start/end, sendi
 |---|---|---|
 | low | SMTP has no session API, so connect per message would duplicate SEND | Fixed — CONNECT/DISCONNECT once per path in the batch |
 | info | A failed batch rolls the log back with the send transaction | Kept — the log matches committed sends |
+
+## Dependencies
+
+- Story #7: Bounce Processing Log (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Consent clear-unsub via notice-mail
@@ -31,6 +32,20 @@ Clearing an unsubscribed state requires Member consent: notice-mail sends the co
 - Must not flip global Member Enabled/Disabled when clearing unsub (C3).
 - Out: preference center; resubscribe without consent.
 
+
+## Dependencies
+
+- Story #1: HTTPS unsubscribe opaque token tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-unsubscribe-consent/epic-unsubscribe-consent.md

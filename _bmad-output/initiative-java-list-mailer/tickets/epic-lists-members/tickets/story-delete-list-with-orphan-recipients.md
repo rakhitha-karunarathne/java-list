@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Delete list with optional orphan recipients
@@ -37,3 +38,18 @@ List **detail** (manage grant) can **Delete** the list. A confirmation dialog in
 
 - In: `DELETE /api/lists/{id}` + `deleteOrphanMembers`; List detail confirm dialog  
 - Out: Deleting campaigns themselves; public subscribe
+
+## Dependencies
+
+- Story #1: List CRUD with path and footer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/campaigns/CampaignDeleteTest.java
+- Matched in: mailer/src/test/java/com/listmailer/lists/ListDeleteServiceTest.java

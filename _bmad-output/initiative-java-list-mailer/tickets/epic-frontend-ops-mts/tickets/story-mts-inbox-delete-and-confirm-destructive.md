@@ -41,6 +41,20 @@ Admins can remove an MTS inbox. Delete removes that inbox and all connected MTS 
 
 `DELETE /api/mts/inboxes/{id}` → `200` `{ "status": "deleted" }` or `404`
 
+
+## Dependencies
+
+- Story #8: MTS index is Inboxes only (no mappings overview) (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE — destructive confirm dialog pattern

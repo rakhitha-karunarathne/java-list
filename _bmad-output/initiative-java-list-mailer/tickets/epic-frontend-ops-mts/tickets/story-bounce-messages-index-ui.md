@@ -8,6 +8,7 @@ after: [10]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Bounce Messages index UI
@@ -59,6 +60,21 @@ Rename sidebar **Bounce Log** → **Bounce Messages** and replace the stub page 
 - Must not merge this surface into Bounce Processing Log.
 - Out: editing raw MIME; mailbox CRUD (Bounce Mailboxes).
 
+
+## Dependencies
+
+- Story #10: Poll one mailbox now (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/CampaignPages.jsx
+- Matched in: mailer/frontend/src/CatalogPages.jsx
 ## References
 
 - prd — FR-25 visibility; FR-26 bounce list UI / extracted error; FR-8 Attention → bounce log

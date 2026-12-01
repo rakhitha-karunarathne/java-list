@@ -60,3 +60,17 @@ Tighten the page-sections pattern: **all** detail content lives in white cards (
 | low | Nested Compose preview used a second `.card` | Fixed — `.compose-preview` pane |
 | low | Attachment/test send not named by user | Placed in Actions card with buttons |
 | info | Path/Footer title still with form card | OK — only Used By was required separate; title split deferred unless asked |
+
+## Dependencies
+
+- Story #8: User detail page sections (Account, List Grants, Security) (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

@@ -8,6 +8,7 @@ after: [1, 2, 7]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Encrypted secrets store (versioned keys)
@@ -49,6 +50,24 @@ Reversible credentials (Sending Path / Bounce / MTS passwords, MFA TOTP seed) li
 
 - In: `secrets` table, SecretStore, config keys, path/bounce/MTS/TOTP wiring, Flyway migrate, Admin rewrap UI on Parameters.
 - Out: AWS Secrets Manager; envelope encryption; returning secrets in APIs.
+
+
+## Dependencies
+
+- Story #1: Sending paths catalog tracer (same epic)
+- Story #2: Bounce mailboxes catalog (same epic)
+- Story #7: Sending path return-path email (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- mailer secrets package / SecretsAdminController present
 
 ## References
 

@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Sending path return-path email
@@ -46,6 +47,21 @@ Admin can set an optional **Return-Path email** on a Sending Path. When present,
 - Empty / null Return-Path = legacy behavior (no envelope override).
 - Out: per-message Return-Path overrides; UI outside Sending Paths form.
 
+
+## Dependencies
+
+- Story #1: Sending paths catalog tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceEventsControllerTest.java
+- Matched in: mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
 ## References
 
 - parent — `epic-catalogs-parameters.md` R1 (sending paths)

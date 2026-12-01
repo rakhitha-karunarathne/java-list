@@ -8,6 +8,7 @@ after: [2, 3]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Expired and already-unsubscribed paths
@@ -30,6 +31,21 @@ Harden public unsubscribe and consent approve flows for repeat visits, stale tok
 - Must not change: token crypto or Public base URL rules (R4, C1).
 - Must not introduce preference center, public subscribe, or operator bypass of consent (R2).
 
+
+## Dependencies
+
+- Story #2: List-Unsubscribe-Post and scoped visibility (same epic)
+- Story #3: Consent clear-unsub via notice-mail (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-unsubscribe-consent/epic-unsubscribe-consent.md

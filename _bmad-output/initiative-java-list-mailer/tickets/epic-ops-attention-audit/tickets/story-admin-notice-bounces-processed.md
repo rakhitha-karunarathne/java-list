@@ -8,6 +8,7 @@ after: [7]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Admin notice Bounces Processed
@@ -33,3 +34,18 @@ When a bounce **process** run disables at least one member, email every enabled 
 
 - In: `BounceProcessService.runProcess`  
 - Out: poll/correlate-only runs
+
+## Dependencies
+
+- Story #7: Bounce Processing Log (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Admin notice email for Bounces Processed may be incomplete
+
+### Evidence
+
+- Admin notice stories clustered; verify each template/trigger

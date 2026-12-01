@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Test send from compose
@@ -53,6 +54,23 @@ Operators can validate content and SMTP connectivity from Compose without queuei
 - Must not change: full Campaign queue dedupe, lifecycle states, or bounce-disable rules on real queue sends.
 - Must not change: Campaign reporting, open pixel, or opaque token issuance on test mail.
 
+
+## Dependencies
+
+- Story #1: Compose Draft queue GreenMail tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Test send can partially deliver then return 502 on later recipient failure.
+- Queue-path SMTP failures do not yet emit OpsHooksPort (only test-send does).
+- Deferred: Test send can partially deliver then return 502 on later recipient failure.
+- Deferred: Queue-path SMTP failures do not yet emit OpsHooksPort (only test-send does).
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

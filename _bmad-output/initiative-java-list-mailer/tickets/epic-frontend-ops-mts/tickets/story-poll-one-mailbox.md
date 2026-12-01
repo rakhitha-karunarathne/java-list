@@ -79,3 +79,17 @@ Poll interval minutes already exists (default 15). Last polled is already stored
    **Given** a poll of that mailbox
    **When** it starts, reads a message, or finishes
    **Then** Last Polling Update on that mailbox is set to that time
+
+## Dependencies
+
+- Story #9: Delete MTS inbox (cascade) and confirm all destructive deletes (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

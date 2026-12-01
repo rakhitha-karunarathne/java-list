@@ -39,3 +39,17 @@ Each processing log has a Parameter, default on. When off, new rows are not writ
 |---|---|---|
 | low | Retention day parameters for the three logs were not validated as integers | Fixed in the same parameter put check |
 | info | Turning a log off does not hide the nav item | Kept — admins can still read existing rows |
+
+## Dependencies
+
+- Story #9: Mail-To-Send Processing Log (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

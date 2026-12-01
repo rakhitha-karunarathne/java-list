@@ -8,6 +8,7 @@ after: [2]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Blob storage and public dl
@@ -52,6 +53,23 @@ Campaign images and similar assets live as database blobs tied to a Campaign. Ou
 - Must not change: open-pixel URL shape (`/t/…`), unsubscribe handlers (later epic), or object-store off-V1 scope (epic boundaries).
 - Must not change: image-fetch modes, SSRF guards, or payload ceilings (story 7).
 
+
+## Dependencies
+
+- Story #2: Multi-list dedupe and content compose (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- HTML rewriter only covers quoted img src forms, not href/srcset/CSS urls.
+- Campaign DELETE is not re-checked against list send grants.
+- Deferred: HTML rewriter only covers quoted img src forms, not href/srcset/CSS urls.
+- Deferred: Campaign DELETE is not re-checked against list send grants.
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

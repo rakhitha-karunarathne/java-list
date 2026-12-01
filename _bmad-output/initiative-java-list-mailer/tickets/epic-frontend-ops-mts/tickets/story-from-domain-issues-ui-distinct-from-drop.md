@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # From-domain Issues UI distinct from Drop
@@ -40,6 +41,20 @@ Operator **From-domain Issues** surface (list open issues, clear) visually and n
 - Hold folder IMAP CREATE remains backend; UI only shows resolution state from API.
 - Out: auto-block counters for Issues.
 
+
+## Dependencies
+
+- Story #1: MTS inbox detail senders and mappings UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/OpsMtsPages.jsx
 ## References
 
 - parent — epic-frontend-ops-mts.md

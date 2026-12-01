@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Attention inbox by role
@@ -65,6 +66,22 @@ Deliver the **Attention** inbox for human-action items: **Admin** sees all actio
 - Must not change: what upstream epics emit (bounce uncorrelated, MTS drop, etc.); only consume and scope display.
 - Must not implement: Audit log UI or Ops Logs retention (stories 1 and 3).
 - Out: email/push notifications for new Attention items (epic Boundaries).
+
+
+## Dependencies
+
+- Story #1: Ops Logs complete with retention tracer (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Attention feature present in backend/frontend
 
 ## References
 

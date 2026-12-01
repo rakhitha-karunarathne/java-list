@@ -8,6 +8,7 @@ after: [epic-ops-attention-audit]
 hitl: true
 risk: medium
 refined: true
+status: done
 ---
 
 # Clearwater shell and role-aware sidebar tracer
@@ -61,6 +62,20 @@ Introduce Clearwater layout chrome and a role-aware sidebar that lists **indexes
 - Must not change backend auth or role claims.
 - Out: dark mode; plugin marketplace UI.
 
+
+## Dependencies
+
+- External/ref: epic-ops-attention-audit
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — epic-frontend-shell.md

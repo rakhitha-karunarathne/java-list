@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Sign-in and MFA step-up UI
@@ -54,6 +55,20 @@ Operator sign-in card: email + password; when API requires MFA, challenge for au
 - User Security enroll UI may be stubbed until Users frontend epic if API already supports enroll elsewhere.
 - Out: OAuth/social login; SMS OTP.
 
+
+## Dependencies
+
+- Story #1: Clearwater shell and role-aware sidebar tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — epic-frontend-shell.md

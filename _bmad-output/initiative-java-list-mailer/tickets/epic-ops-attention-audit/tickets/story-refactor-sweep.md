@@ -8,6 +8,7 @@ after: [1, 2, 3, 4]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # Refactor sweep
@@ -56,6 +57,23 @@ Cleanup-only pass across **ops-log**, **attention**, and **audit** slices after 
 - Must not change: Flyway schema unless purely cosmetic rename with no behavior change (avoid in sweep).
 - Out: performance optimization projects unrelated to observability slices.
 
+
+## Dependencies
+
+- Story #1: Ops Logs complete with retention tracer (same epic)
+- Story #2: Attention inbox by role (same epic)
+- Story #3: Append-only Audit with Campaign status events (same epic)
+- Story #4: C8 detail-not-nav IA verification (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-ops-attention-audit/epic-ops-attention-audit.md

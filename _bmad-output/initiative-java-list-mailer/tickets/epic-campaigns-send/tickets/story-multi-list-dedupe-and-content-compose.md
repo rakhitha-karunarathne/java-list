@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Multi-list dedupe and content compose
@@ -59,6 +60,25 @@ Extends the tracer compose flow so operators can target multiple Lists in one Ca
 - Must not change: Draft → Queued → Sending → Finished lifecycle, Stop/Requeue rules, test-send behavior, or Notice sending path (epic C4).
 - Must not change: per-Member enable/disable and unsubscribe exclusions already enforced at enqueue (lists/members epic).
 
+
+## Dependencies
+
+- Story #1: Compose Draft queue GreenMail tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Compose does not resume Draft after refresh (no campaign picker / GET hydrate).
+- No hard caps on attachment count/size or encoded attachment filenames.
+- No dedicated JavaMailSmtpAdapter MIME-structure unit test.
+- Deferred: Compose does not resume Draft after refresh (no campaign picker / GET hydrate).
+- Deferred: No hard caps on attachment count/size or encoded attachment filenames.
+- Deferred: No dedicated JavaMailSmtpAdapter MIME-structure unit test.
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

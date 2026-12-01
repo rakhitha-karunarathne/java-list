@@ -8,6 +8,7 @@ after: [5]
 hitl: false
 risk: medium
 refined: true
+status: todo
 ---
 
 # Initiative observability end-to-end suite
@@ -75,6 +76,22 @@ Closing **test-profile suite** for epic-ops-attention-audit and cross-epic obser
 - Must not change: production default profile schedules or retention seeds except via existing Parameters UI.
 - Must not replace: story-level unit tests; integrated GreenMail/IMAP fixtures only.
 - Out: full Clearwater UI automation unless already in repo test harness (IA verified in story 4).
+
+
+## Dependencies
+
+- Story #5: Refactor sweep (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `todo`_
+
+- No initiative observability end-to-end suite artifact found
+
+### Evidence
+
+- Searched observability/e2e suite markers
 
 ## References
 

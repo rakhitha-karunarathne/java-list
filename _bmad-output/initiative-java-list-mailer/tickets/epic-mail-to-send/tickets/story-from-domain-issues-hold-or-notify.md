@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # From-domain Issues hold or notify
@@ -69,6 +70,21 @@ When a substitute From domain does not match the List’s Sending-path From doma
 - Hold/delete-and-notify notices use Notice sending path; Campaign send path unchanged.
 - Auth/spam/DMARC matrix (R3) runs before From-domain Issue creation when both apply; this story owns Issue hold/delete semantics only.
 
+
+## Dependencies
+
+- Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
+- Matched in: mailer/src/test/java/com/listmailer/mts/MtsCatalogReferenceTest.java
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

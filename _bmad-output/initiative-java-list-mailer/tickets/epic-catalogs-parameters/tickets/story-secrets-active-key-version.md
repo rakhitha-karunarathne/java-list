@@ -8,6 +8,7 @@ after: [8]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Secrets active key version and 1024 key slots
@@ -34,3 +35,18 @@ Support long-lived deployments: scan `MAILER_SECRETS_KEY_1` … `MAILER_SECRETS_
 
 - In: `SecretsKeyEnv` max 1024; active version env/property; crypto current; SecretStore rewrap/outdated  
 - Out: Storing master keys in Parameters UI
+
+## Dependencies
+
+- Story #8: Encrypted secrets store (versioned keys) (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/campaigns/InlineImagePlannerTest.java
+- Matched in: mailer/src/test/java/com/listmailer/secrets/SecretsConfigTest.java

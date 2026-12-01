@@ -8,6 +8,7 @@ after: [epic-unsubscribe-consent, epic-bounce-processing, epic-mail-to-send]
 hitl: true
 risk: medium
 refined: true
+status: built
 ---
 
 # Ops Logs complete with retention tracer
@@ -66,6 +67,23 @@ Make **Ops Logs** the durable operator trail for send-queue passes, **bounce mai
 - Must not implement: full Attention inbox UX by role (story 2) or Audit rows (story 3).
 - Out: external SIEM export; real-time push notifications (epic Boundaries).
 
+
+## Dependencies
+
+- External/ref: epic-unsubscribe-consent
+- External/ref: epic-bounce-processing
+- External/ref: epic-mail-to-send
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceCorrelationServiceTest.java
+- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceEventsRetentionJobTest.java
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-ops-attention-audit/epic-ops-attention-audit.md

@@ -48,3 +48,17 @@ Admins get a Mail-To-Send Processing Log: process start/end, inbox connect/disco
 |---|---|---|
 | low | FETCH is written even when the message is dropped | Kept — "each email fetched and processed" includes the gate result |
 | info | Index capped at 500 | Same as the other processing logs |
+
+## Dependencies
+
+- Story #8: Queue Sending Log (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

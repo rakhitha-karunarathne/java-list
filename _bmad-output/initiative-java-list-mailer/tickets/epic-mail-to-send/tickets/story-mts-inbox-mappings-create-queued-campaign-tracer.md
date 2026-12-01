@@ -8,6 +8,7 @@ after: [epic-campaigns-send, epic-bounce-processing]
 hitl: true
 risk: high
 refined: true
+status: done
 ---
 
 # MTS inbox mappings create Queued campaign tracer
@@ -73,6 +74,21 @@ End-to-end tracer for Mail-to-send: Admin configures an IMAP MTS inbox (via mail
 - Must not implement From-domain Issues, auth/spam/DMARC matrix, Drop log, or global blocks (stories 2–4).
 - Out: POP3; external spam service / AI spam scoring.
 
+
+## Dependencies
+
+- External/ref: epic-campaigns-send
+- External/ref: epic-bounce-processing
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

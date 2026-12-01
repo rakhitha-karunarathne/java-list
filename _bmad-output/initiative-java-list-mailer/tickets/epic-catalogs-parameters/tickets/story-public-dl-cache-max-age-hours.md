@@ -8,6 +8,7 @@ after: [5]
 hitl: false
 risk: low
 refined: true
+status: built
 ---
 
 # Public /dl cache max-age hours parameter
@@ -37,3 +38,18 @@ Public campaign image downloads at `/dl/{campaignId}/{filename}` send `Cache-Con
 
 - In: ParameterKeys/Definitions seed; Parameters PUT validation (>= 1); `PublicDlController` Cache-Control; user-guide  
 - Out: CDN/proxy config; ETag/Last-Modified; changing which content `/dl` serves
+
+## Dependencies
+
+- Story #5: Parameters Admin UI descriptions and seeds (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Confirm Parameters key + Cache-Control on /dl use max-age hours
+
+### Evidence
+
+- Cache-Control / dl paths present; parameter wiring needs confirm

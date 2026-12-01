@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: low
 refined: true
+status: built
 ---
 
 # Collapsible nav categories; Campaigns before Lists
@@ -34,3 +35,18 @@ Operator sidebar categories become collapsible. **Campaigns** appears **before**
 
 - In: `navConfig.js` order; `Shell.jsx` collapse UI; light CSS  
 - Out: Site title / MFA issuer (separate story); persisting collapse across sessions (optional later)
+
+## Dependencies
+
+- Story #1: Clearwater shell and role-aware sidebar tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/App.jsx
+- Matched in: mailer/frontend/src/CampaignPages.jsx

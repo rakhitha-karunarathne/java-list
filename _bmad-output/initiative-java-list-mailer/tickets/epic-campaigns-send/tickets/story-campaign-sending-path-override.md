@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Campaign sending path override
@@ -47,6 +48,22 @@ Compose / Draft edit can optionally select a **Sending Path** for the Campaign. 
 - Does not change Notice sending path.
 - Requeue of Stopped/Finished keeps the Campaign’s stored path (edit only in Draft).
 - Out: per-recipient path; List path UI changes.
+
+
+## Dependencies
+
+- Story #1: Compose Draft queue GreenMail tracer (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- CampaignsController.applySendingPath / sendingPathId on create+update
 
 ## References
 

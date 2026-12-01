@@ -1,14 +1,53 @@
-# Story: Send pacing parameters
+---
+id: 11
+type: story
+title: "Send pacing parameters"
+parent: epic-campaigns-send
+refined: true
+status: done
+---
 
-Status: done
+# Send pacing parameters
 
-Replaces `send.queue.throttle.per.minute`. Four Parameters on the Parameters page:
+## Description
 
-- `send.delay.per.email.ms` default 1000. Pause before each send after the first in a run. Integer >= 0.
-- `send.batch.size` default 600. Maximum SMTP sends in one schedule run. Integer >= 1.
-- `send.batch.duration.minutes` default 10. The run stops before the next send once this time is up, even if the batch is not full. Integer >= 1.
-- `send.messages.per.hour` default 3600. Count of SENT rows in the last 60 minutes. A run sends only the remaining room, and never more than the batch size. When the hour is full, the run sends nothing and writes no Queue Sending Log row. Integer >= 1.
+Replace per-minute throttle with delay per email, batch size, batch duration, and a rolling hourly cap. All four are Parameters.
 
-Each message commits in its own transaction. The delay is slept outside that transaction and is cut short so the run does not sleep past the deadline.
+## Requirements
 
-V26 deletes the old parameter row. The app seeds the four new keys on startup.
+1. **Acceptance**
+   **Given** the current codebase and epic context
+   **When** this story is implemented
+   **Then** the following holds: A full hour sends only the remaining room; a run stops at the duration even when the batch is not full.
+
+2. **Dependencies**
+   **Given** upstream work
+   **When** starting this story
+   **Then** prerequisites are satisfied: #6 Send-queue throttle and schedules
+
+## Boundaries
+
+- Stay within epic `epic-campaigns-send` scope.
+- Prefer extending existing packages over new layers.
+
+
+## Dependencies
+
+- Story #6: Send-queue throttle and schedules (same epic)
+
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- V26__send_pacing_parameters.sql
+
+## References
+
+- parent — `_bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/`
+- tickets — `tickets.toml` entry id 11

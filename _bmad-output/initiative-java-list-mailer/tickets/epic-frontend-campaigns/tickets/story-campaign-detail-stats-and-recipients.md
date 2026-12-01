@@ -45,3 +45,17 @@ Campaign detail shows lists in a table. A separate section shows send start, sen
 |---|---|---|
 | low | Send finish on a still-sending campaign would look complete | Fixed — finish is set only when status is Finished |
 | info | Waiting rows are counted, not listed as recipients | Matches "addresses sent to" |
+
+## Dependencies
+
+- Story #2: Campaign detail Stop Requeue Add List UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

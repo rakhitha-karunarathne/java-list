@@ -41,6 +41,20 @@ Align connection forms so **Port** follows **Host**, and **Password** follows **
 - In: SPA field order; `POST /api/bounce-mailboxes/test-connection`.
 - Out: Changing validation rules; Bounce e2e against GreenMail in browser.
 
+
+## Dependencies
+
+- Story #6: Mail server connection test for Sending Paths and MTS Inboxes (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE — Test Connection; Add Mail Box

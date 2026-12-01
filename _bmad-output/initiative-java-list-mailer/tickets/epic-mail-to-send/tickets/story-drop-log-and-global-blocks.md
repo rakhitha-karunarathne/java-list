@@ -8,6 +8,7 @@ after: [3]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Drop log and global blocks
@@ -73,6 +74,21 @@ Operator views and actions for Mail-to-send **Drop log** (distinct from **From-d
 - From-domain Issues, hold folders, and delete-and-notify remain story 2.
 - Campaign Queued creation remains story 1 + gates; this story does not create Campaigns.
 
+
+## Dependencies
+
+- Story #3: Auth spam DMARC outcome matrix (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/mts/MtsDropServiceTest.java
+- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

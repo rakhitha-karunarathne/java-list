@@ -62,6 +62,20 @@ Inbox detail must let Admins update mailbox account settings. Authorized-sender 
 - `PUT /api/mts/inboxes/{id}/senders/{email}/grants` — body `{ grants: [{ listId, granted, substituteFrom, footerId }] }`
 - `GET /api/mts/mappings` — flat grant overview rows for index
 
+
+## Dependencies
+
+- Story #1: MTS inbox detail senders and mappings UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - parent — epic-frontend-ops-mts.md

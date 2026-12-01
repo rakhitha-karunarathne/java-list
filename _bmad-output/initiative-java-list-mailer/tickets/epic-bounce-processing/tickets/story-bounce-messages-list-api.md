@@ -8,6 +8,7 @@ after: [3, 4]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Bounce messages list API
@@ -60,6 +61,24 @@ Today `bounce_events` are persisted by poll/correlate/process but there is **no 
 - Must not replace Bounce Processing Log (`activity_logs` kind BOUNCE).
 - Out: TTL purge jobs (FR-26 TTLs may already exist or stay Parameters-only until a retention story); full raw MIME download UI.
 - Non-bounce mailbox noise discarded at ingest stays discarded (FR-25).
+
+
+## Dependencies
+
+- Story #3: Bounce correlation ladder and safety (same epic)
+- Story #4: Daily hard soft bounce process (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- mailer/src/main/java/com/listmailer/bounce/BounceEventsController.java
+- mailer/src/test/java/com/listmailer/bounce/BounceEventsControllerTest.java
 
 ## References
 

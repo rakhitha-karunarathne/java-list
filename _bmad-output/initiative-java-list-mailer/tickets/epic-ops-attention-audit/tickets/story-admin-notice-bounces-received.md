@@ -8,6 +8,7 @@ after: [7]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Admin notice Bounce(s) Received
@@ -32,3 +33,18 @@ When a bounce **fetch** run ingests at least one message, correlate those events
 
 - In: `BouncePollService.pollDue` / `pollOne`  
 - Out: process/disable notices (story 13)
+
+## Dependencies
+
+- Story #7: Bounce Processing Log (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Admin notice email for Bounce(s) Received may be incomplete
+
+### Evidence
+
+- Admin notice stories clustered; verify each template/trigger

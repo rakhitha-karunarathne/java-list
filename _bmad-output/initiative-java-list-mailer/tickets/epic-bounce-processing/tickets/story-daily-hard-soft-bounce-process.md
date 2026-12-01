@@ -8,6 +8,7 @@ after: [3]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Daily hard soft bounce process
@@ -91,6 +92,20 @@ Scheduled **daily bounce-process** (default 02:00 UTC per Parameters) walks each
 - Must not implement: MTS spam/auth rules or Notice sending path behavior.
 - Out: payload oversize incrementing auto-block (initiative addendum rejected path).
 
+
+## Dependencies
+
+- Story #3: Bounce correlation ladder and safety (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-bounce-processing/epic-bounce-processing.md

@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Hot-path DB indexes for bounce correlation and joins
@@ -34,3 +35,19 @@ Regular scheduled and admin queries (bounce correlate/process, send queue, list 
 
 - In: Flyway V45 (or next) indexes only; short docs  
 - Out: Query rewrites, partitioning, covering indexes for every UI sort, EXPLAIN automation in CI
+
+## Dependencies
+
+- Story #1: Compose MariaDB Boot Flyway tracer (same epic)
+
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- mailer/src/main/resources/db/migration/V45__hot_path_indexes.sql

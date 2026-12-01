@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Lists index detail and bulk add UI
@@ -40,6 +41,22 @@ refined: true
 
 - No Member index here (story 2).
 - Out: public subscribe form.
+
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Lists frontend pages present
 
 ## References
 

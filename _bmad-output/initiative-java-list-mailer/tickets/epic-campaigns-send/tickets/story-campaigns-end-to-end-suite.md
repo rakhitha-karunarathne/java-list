@@ -8,6 +8,7 @@ after: [9]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Campaigns end-to-end suite
@@ -51,6 +52,20 @@ Automated test-profile suite proves the Campaign send path end-to-end after refa
 - Must not change: production default profile behavior; suite runs under test profile only.
 - Must not replace: story-level unit tests; this is integrated GreenMail coverage only.
 
+
+## Dependencies
+
+- Story #9: Refactor sweep (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

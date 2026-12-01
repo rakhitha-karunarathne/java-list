@@ -29,3 +29,17 @@ A successful Queue from the Compose page leaves Compose and opens that campaign'
    **Given** Queue is rejected
    **When** the error is shown
    **Then** the operator remains on Compose
+
+## Dependencies
+
+- Story #7: Edit a Draft campaign from Compose (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

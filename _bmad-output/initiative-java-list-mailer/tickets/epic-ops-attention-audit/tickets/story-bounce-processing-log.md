@@ -58,3 +58,17 @@ Admins get a Bounce Processing Log of bounce poll and process activity: process 
 |---|---|---|
 | low | Empty poll and correlate ticks would flood the log | Fixed — skipped when nothing is due or ingested. Daily process still logs start/end |
 | info | Index capped at 500 | Documented on the page. Older rows remain until retention |
+
+## Dependencies
+
+- Story #1: Ops Logs complete with retention tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

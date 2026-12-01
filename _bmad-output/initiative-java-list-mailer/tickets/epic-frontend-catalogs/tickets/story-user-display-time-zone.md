@@ -8,6 +8,7 @@ after: [10]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # User display time zone (My Account + client timestamps)
@@ -43,6 +44,21 @@ Each user picks a **display time zone** on My Account. The SPA shows every times
 - In: `users.time_zone`, `GET /api/me`, `PUT /api/me/time-zone`, My Account Time Zone card, shared SPA formatter used by all timestamp displays.
 - Out: Server formatting; per-list or per-campaign zones; changing how send schedules interpret wall-clock (still UTC/Instant as today).
 
+
+## Dependencies
+
+- Story #10: My Account self-service (password and MFA) (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/users/MeAccountControllerTest.java
+- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
 ## References
 
 - parent — epic-frontend-catalogs.md

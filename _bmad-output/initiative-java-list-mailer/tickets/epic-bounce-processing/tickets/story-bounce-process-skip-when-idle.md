@@ -8,6 +8,7 @@ after: [4]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Bounce process skips when no new correlated bounces
@@ -40,6 +41,22 @@ refined: true
 
 - In: `BounceProcessService` / controller message; idle check without loading bounce payloads.
 - Out: Changing disable/holdback rules; persisting the idle watermark across JVM restart (in-memory is enough; after restart one re-walk of leftover CORRELATED is allowed).
+
+
+## Dependencies
+
+- Story #4: Daily hard soft bounce process (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Confirm bounce process short-circuits when no new correlated bounces
+
+### Evidence
+
+- Bounce process services exist; idle-skip AC needs confirm
 
 ## References
 

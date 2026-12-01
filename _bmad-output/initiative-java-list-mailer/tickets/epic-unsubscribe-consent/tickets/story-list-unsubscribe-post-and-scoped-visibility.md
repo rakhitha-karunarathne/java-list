@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # List-Unsubscribe-Post and scoped visibility
@@ -30,6 +31,20 @@ RFC List-Unsubscribe-Post one-click unsubscribe uses the same `/unsubscribe/<tok
 - Must not change: consent `/approve/<token>` or Notice sending path mail (story 3).
 - Must not change: bounce-driven global disable rules (epic-bounce-processing).
 
+
+## Dependencies
+
+- Story #1: HTTPS unsubscribe opaque token tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-unsubscribe-consent/epic-unsubscribe-consent.md

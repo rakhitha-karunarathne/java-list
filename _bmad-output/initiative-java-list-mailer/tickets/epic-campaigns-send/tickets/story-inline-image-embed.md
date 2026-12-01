@@ -8,6 +8,7 @@ after: [5, 7]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Inline CID embed for fetched campaign images
@@ -102,6 +103,24 @@ UI label everywhere: **Embed images in message**. Help text must explain in plai
 
 - In: two Parameter keys (KB); `campaigns.embed_images`; `mts_inboxes.embed_images`; compose + campaign UI toggle + help; MTS inbox Admin toggle + help; MTS create copy; preserve inbound CID; SMTP related/CID path; test-send parity; **automated tests in req 9**.
 - Out: Changing Image-fetch Off/Best Effort/Mandatory; per-list embed override; editing size limits on Campaign or inbox.
+
+
+## Dependencies
+
+- Story #5: Blob storage and public dl (same epic)
+- Story #7: Image-fetch modes SSRF and payload ceilings (same epic)
+
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- InlineImagePlanner.java + CampaignSendService.planOutbound
 
 ## References
 

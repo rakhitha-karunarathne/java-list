@@ -8,6 +8,7 @@ after: [2]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Bounce correlation ladder and safety
@@ -75,6 +76,20 @@ After poll ingest, match each bounce to a send-queue row using the **correlation
 - Must not mark list **unsubscribe** on bounce disable paths (epic C3; disable is story 4).
 - Must not change: send-queue field population at SMTP send (epic-campaigns-send); consume contract only.
 
+
+## Dependencies
+
+- Story #2: Bounce mailbox poll schedule (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-bounce-processing/epic-bounce-processing.md

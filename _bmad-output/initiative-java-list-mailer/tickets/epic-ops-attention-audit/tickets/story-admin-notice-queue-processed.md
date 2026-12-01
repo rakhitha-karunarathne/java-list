@@ -8,6 +8,7 @@ after: [8]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Admin notice Queue Processed
@@ -35,3 +36,18 @@ When a send-queue drain run finds pending work, email every **enabled Admin** wi
 
 - In: scheduled/manual queue drain via `processPendingBatch`  
 - Out: test send; changing Attention UI
+
+## Dependencies
+
+- Story #8: Queue Sending Log (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Admin notice email for Queue Processed may be incomplete
+
+### Evidence
+
+- Admin notice stories clustered; verify each template/trigger

@@ -36,6 +36,20 @@ The Mail-to-send index is an **Inboxes** page: list of mail boxes only. List gra
 - In: SPA labels + remove index mappings table; EXPERIENCE / docs wording.
 - Out: Removing `GET /api/mts/mappings` (still used by inbox detail List Grants); renaming inbox-detail grant UI.
 
+
+## Dependencies
+
+- Story #7: MTS inbox edit and per-sender list grants (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE — Mail-to-send / Inboxes

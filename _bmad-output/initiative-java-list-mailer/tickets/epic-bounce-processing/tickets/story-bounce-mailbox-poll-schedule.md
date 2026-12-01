@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Bounce mailbox poll schedule
@@ -61,6 +62,20 @@ Schedule polling of every catalogued **Bounce mailbox** through **mailbox-query*
 - Must not implement: mail-to-send inbox mappings (epic-mail-to-send); only bounce catalog mailboxes here.
 - Out: POP3; external spam scoring (epic Boundaries).
 
+
+## Dependencies
+
+- Story #1: mailbox-query IMAP utility tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-bounce-processing/epic-bounce-processing.md
