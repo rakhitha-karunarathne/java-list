@@ -12,12 +12,12 @@ App runtime setup (Docker / JDK / Maven) stays in the root [README.md](../README
 | `.cursor/rules/*.mdc`, `.cursor/hooks*` | yes | Thin project policy (graphify-first, ponytail); not vendor skill trees |
 | `AGENTS.md` | yes | Short agent instructions |
 | `_bmad/config.toml`, `_bmad/custom/` | yes | Project BMad config / shared customizations |
-| `_bmad-output/` | **yes** | Planning decisions and artifacts (PRD, architecture, UX, tickets) — always commit |
+| `_bmad-output/` | **yes** | Planning + UX artifacts that cannot be auto-regenerated (PRD, architecture, tickets, mockups under `**/mockups/` and UX `.working/`) — always commit |
 | `.agents/skills/` | **no** | Installed skill copies (large, upstream-owned) |
 | `_bmad/scripts/`, `_bmad/*/scripts/`, `_bmad/render/` | **no** | Materialized by BMad setup |
 | `graphify-out/` | **no** | Local knowledge graph |
 
-Do not commit installed skills. Change what the repo wants by editing `skills.packages.json`, then re-run the bootstrap.
+Do not commit installed skills. Never gitignore `_bmad-output/` (including mockups). Change what the repo wants by editing `skills.packages.json`, then re-run the bootstrap.
 
 ## Prerequisites
 
@@ -65,7 +65,7 @@ When the user asks to set up the development environment or AI skills on a new m
 3. Run the platform script: `scripts/setup-dev-skills.ps1` on Windows, `scripts/setup-dev-skills.sh` elsewhere. Prefer the script over hand-rolled `npx` loops so optional packages and agents stay consistent.
 4. If a non-optional package fails, stop and report the error. Optional failures may continue.
 5. After skills land under `.agents/skills/`, run **BMad setup** per the installed `bmad` skill (uv + `setup.py` flow). Keep `_bmad/config.toml` answers; do not delete user customizations under `_bmad/custom/` without asking.
-6. Remind the user that `.agents/skills/`, `_bmad/scripts/`, `_bmad/render/`, and `graphify-out/` must stay uncommitted. **Do commit** `_bmad-output/` planning artifacts.
+6. Remind the user that `.agents/skills/`, `_bmad/scripts/`, `_bmad/render/`, and `graphify-out/` must stay uncommitted. **Do commit** `_bmad-output/` (PRD, architecture, tickets, UX mockups, and other non-regenerable artifacts).
 7. For the app itself, follow the root README (`docker compose up -d --build`).
 
 ## Updating skills
@@ -73,3 +73,4 @@ When the user asks to set up the development environment or AI skills on a new m
 - Edit `skills.packages.json` when adding/removing upstream packages.
 - Re-run the bootstrap script (or `npx skills update -p -y` once the lock is GitHub-sourced).
 - Commit manifest + lock changes only — never the installed trees under `.agents/skills/`.
+- Never add `_bmad-output/` (or its mockups) to `.gitignore`.
