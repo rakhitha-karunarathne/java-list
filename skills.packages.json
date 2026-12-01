@@ -46,6 +46,6 @@
     "Ensure uv is available (BMad setup scripts).",
     "After packages install, run BMad setup so _bmad/ scripts are materialized: ask the AI 'bmad setup' or follow docs/dev-environment.md.",
     "Install the graphify CLI if hooks should run: pip/uv tool install per graphify skill docs.",
-    "Do not commit .agents/skills/, _bmad/scripts/, _bmad/render/, or _bmad-output/."
+    "Do not commit .agents/skills/, _bmad/scripts/, or _bmad/render/. Always keep _bmad-output/ planning artifacts in git."
   ]
 }

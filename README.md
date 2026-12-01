@@ -108,7 +108,7 @@ Uses `jdbc:mariadb://localhost:3306/mailer` by default.
 - [docs/deploy.md](docs/deploy.md) — HTTPS, secrets placement, Compose shapes, campaign E2E gate  
 - [docs/db-indexes.md](docs/db-indexes.md) — hot-path Flyway indexes (bounce correlate, joins)  
 - [docs/dev-environment.md](docs/dev-environment.md) — AI skills / Cursor bootstrap (not committed under `.agents/skills/`)  
-- Planning / tickets under `_bmad-output/` (local only; gitignored)
+- Planning / architecture / tickets under [`_bmad-output/`](_bmad-output/) (committed)
 
 ### AI skills bootstrap (new machine)
 
