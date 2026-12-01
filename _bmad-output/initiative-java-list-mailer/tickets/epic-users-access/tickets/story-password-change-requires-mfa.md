@@ -8,7 +8,7 @@ after: [4]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Password change requires MFA when enrolled
@@ -43,13 +43,15 @@ If the operator has MFA enabled, changing password on My Account must include a 
 
 - Story #4: TOTP enroll unenroll and login challenge (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/users/MeAccountControllerTest.java
-- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
+- mailer/src/main/java/com/listmailer/users/MeAccountController.java — mfaCode required when enrolled
+- mailer/src/test/java/com/listmailer/users/MeAccountControllerTest.java
+- mailer/frontend/src/UsersPages.jsx — MFA field when mfaEnabled

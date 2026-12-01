@@ -39,12 +39,15 @@ When an operator starts MFA enrollment on **My Account**, show a **QR code** for
 - Story #4: TOTP enroll unenroll and login challenge (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- TOTP/MFA enroll paths present (users-access epic)
+- mailer/frontend/src/MfaQr.jsx and mfaQr.js — client-side qrcode package
+- mailer/frontend/src/UsersPages.jsx — SecurityMfaPanel shows QR
+- mailer/frontend/src/mfaQr.test.mjs

@@ -50,16 +50,21 @@ Replace tracer Ops/Attention/Audit views with Clearwater tables: Ops index → d
 
 - External/ref: epic-frontend-shell
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- OPS_ERROR highlight is text column only, no warning row styling
+- Ops Logs has no category filter; Attention lacks deep links to campaign/list when API provides refs
+- HITL Attention chrome sign-off not in story record
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/App.jsx
-- Matched in: mailer/frontend/src/CatalogPages.jsx
+- mailer/frontend/src/FeaturePages.jsx — AttentionInbox, OpsLogs index+detail, AuditLog
+- mailer/frontend/src/navConfig.js — Attention hidden for List sender; Audit LM-visible
+- mailer/frontend/src/FeaturePages.jsx — Attention 403 forbidden message for sender
+
 ## References
 
 - parent — epic-frontend-ops-mts.md

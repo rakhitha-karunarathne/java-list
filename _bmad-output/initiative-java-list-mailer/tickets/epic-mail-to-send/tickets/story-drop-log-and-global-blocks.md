@@ -8,7 +8,7 @@ after: [3]
 hitl: false
 risk: high
 refined: true
-status: built
+status: done
 ---
 
 # Drop log and global blocks
@@ -79,16 +79,19 @@ Operator views and actions for Mail-to-send **Drop log** (distinct from **From-d
 
 - Story #3: Auth spam DMARC outcome matrix (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/mts/MtsDropServiceTest.java
-- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
+- mailer/src/main/java/com/listmailer/mts/MtsDropService.java — drop log, auto-block N/day, blocks
+- mailer/src/main/java/com/listmailer/mts/MtsAdminController.java — drop-log list/resolve/block APIs
+- mailer/frontend/src/OpsMtsPages.jsx — drop log UI
+
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

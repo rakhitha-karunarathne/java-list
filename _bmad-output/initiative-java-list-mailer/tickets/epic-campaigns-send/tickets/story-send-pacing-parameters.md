@@ -37,15 +37,18 @@ Replace per-minute throttle with delay per email, batch size, batch duration, an
 
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- V26__send_pacing_parameters.sql
+- mailer/src/main/resources/db/migration/V26__send_pacing_parameters.sql — drops throttle.per.minute
+- mailer/src/main/java/com/listmailer/campaigns/SendQueueProcessor.java — four pacing params
+- mailer/src/test/java/com/listmailer/campaigns/SendLimitsTest.java — hourly cap math
 
 ## References
 

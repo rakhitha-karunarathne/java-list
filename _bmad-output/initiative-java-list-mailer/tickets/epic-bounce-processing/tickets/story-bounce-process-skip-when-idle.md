@@ -8,7 +8,7 @@ after: [4]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Bounce process skips when no new correlated bounces
@@ -48,15 +48,18 @@ status: built
 - Story #4: Daily hard soft bounce process (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Confirm bounce process short-circuits when no new correlated bounces
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Bounce process services exist; idle-skip AC needs confirm
+- mailer/src/main/java/com/listmailer/bounce/BounceProcessService.java — lastCorrelatedSig idle skip
+- mailer/src/main/java/com/listmailer/bounce/BounceProcessController.java — SKIPPED response message
+- mailer/src/test/java/com/listmailer/bounce/BounceProcessAsyncTest.java — asserts SKIPPED
 
 ## References
 

@@ -49,16 +49,20 @@ Drop log combined + per-mailbox filter (inbox config link pre-filters). Row show
 
 - Story #1: MTS inbox detail senders and mappings UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Drop log rows lack mailbox/time columns; no per-row block sender/domain actions (only Global Blocks page POST)
+- MTS inbox detail has no navigation link to pre-filtered Drop log
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/ConfirmDialog.jsx
-- Matched in: mailer/frontend/src/FeaturePages.jsx
+- mailer/frontend/src/OpsMtsPages.jsx — DropLogPage resolve + inbox filter param; GlobalBlocksPage unblock
+- mailer/src/main/java/com/listmailer/mts/MtsAdminController.java — drop-log, blocks APIs
+- mailer/frontend/src/FeaturePages.jsx — drop-log inboxFilter via detailId
+
 ## References
 
 - parent — epic-frontend-ops-mts.md

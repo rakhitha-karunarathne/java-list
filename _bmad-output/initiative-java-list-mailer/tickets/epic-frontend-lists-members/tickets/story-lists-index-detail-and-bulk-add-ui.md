@@ -8,7 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: medium
 refined: true
-status: done
+status: built
 ---
 
 # Lists index detail and bulk add UI
@@ -48,15 +48,18 @@ status: done
 - External/ref: epic-frontend-shell
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- Role scope for List manager enforced server-side; FE does not document grant scoping on index
 
 ### Evidence
 
-- Lists frontend pages present
+- mailer/frontend/src/ListsMembersPages.jsx — Lists index/detail, bulk-add skip counts
+- mailer/src/main/java/com/listmailer/members/ListMembersController.java — bulk members API
+- mailer/frontend/src/FeaturePages.jsx — case 'lists'
 
 ## References
 

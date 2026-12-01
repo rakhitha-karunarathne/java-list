@@ -8,7 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: medium
 refined: true
-status: done
+status: built
 ---
 
 # Sending paths and Footers index-detail UI
@@ -55,15 +55,18 @@ SPA indexes for **Sending paths** and **Footers** with row → detail; Used By l
 - External/ref: epic-frontend-shell
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- Index ordering is API default, not documented newest/name sort in UI
 
 ### Evidence
 
-- Catalog frontend pages for paths/footers
+- mailer/frontend/src/CatalogPages.jsx — SendingPathsPage/FootersPage index, detail, Used By, delete conflict
+- mailer/frontend/src/catalogUi.jsx — DeleteBlocked, UsedByList
+- mailer/src/main/java/com/listmailer/catalogs/SendingPathsController.java — REST CRUD
 
 ## References
 

@@ -73,15 +73,18 @@ Deliver the **Attention** inbox for human-action items: **Admin** sees all actio
 - Story #1: Ops Logs complete with retention tracer (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- UX warning token styling is minimal (opsHighlight column text, not DESIGN.md color token)
 
 ### Evidence
 
-- Attention feature present in backend/frontend
+- mailer/src/main/java/com/listmailer/ops/AttentionService.java — Admin vs LM scope; sender 403
+- mailer/src/main/java/com/listmailer/ops/AttentionController.java — opsHighlight for OPS_ERROR
+- mailer/frontend/src/navConfig.js — Attention hidden for LIST_SENDER
 
 ## References
 

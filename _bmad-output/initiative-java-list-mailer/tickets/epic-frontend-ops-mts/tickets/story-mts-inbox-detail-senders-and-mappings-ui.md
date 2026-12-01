@@ -47,16 +47,20 @@ Upgrade Mail-to-send index; inbox detail for IMAP settings, authorized senders, 
 
 - External/ref: epic-frontend-shell
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Index shows inboxes only; no global all-mappings overview (GET /api/mts/mappings unused in FE)
+- No inbox detail link to pre-filtered Drop log
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/confirmDelete.test.js
-- Matched in: mailer/frontend/src/ConnectionTest.jsx
+- mailer/frontend/src/OpsMtsPages.jsx — MtsPage inbox index/detail, senders, list grants/mappings
+- mailer/src/main/java/com/listmailer/mts/MtsAdminController.java — /api/mts/inboxes CRUD
+- mailer/frontend/src/mtsNav.js — detail routing (C8)
+
 ## References
 
 - parent — epic-frontend-ops-mts.md

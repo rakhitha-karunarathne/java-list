@@ -8,7 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # MTS Used By on catalog references
@@ -58,16 +58,19 @@ Catalog **Used By** for Sending paths and Footers includes Mail-to-send **mappin
 
 - Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/catalogs/CatalogReferenceServiceTest.java
-- Matched in: mailer/src/test/java/com/listmailer/catalogs/SendingPathReturnPathTest.java
+- mailer/src/main/java/com/listmailer/mts/MtsAdminController.java — CatalogReferenceService for paths/footers
+- mailer/src/main/java/com/listmailer/catalogs/SendingPathsController.java — usedBy blocks delete
+- mailer/src/main/java/com/listmailer/mts/MtsCampaignFactory.java — CAMPAIGN path reference
+
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

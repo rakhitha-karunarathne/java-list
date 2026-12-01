@@ -74,16 +74,20 @@ Make **Ops Logs** the durable operator trail for send-queue passes, **bounce mai
 - External/ref: epic-bounce-processing
 - External/ref: epic-mail-to-send
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Queue-path (non test-send) SMTP failures lack OpsHooksPort ops log + Admin Attention (deferred-work.md test-send story)
+- Send pass primary trail is activity-logs (SEND) vs ops-logs index for queue drain
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceCorrelationServiceTest.java
-- Matched in: mailer/src/test/java/com/listmailer/bounce/BounceEventsRetentionJobTest.java
+- mailer/src/main/java/com/listmailer/ops/OpsLogsController.java and OpsRetentionJob.java
+- mailer/src/main/java/com/listmailer/ops/PersistingOpsHooks.java — poll failures → ops log + Attention
+- mailer/src/main/java/com/listmailer/campaigns/CampaignSendService.java — queue SMTP FAIL only ActivityLogService, not ops.opsLog
+
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-ops-attention-audit/epic-ops-attention-audit.md

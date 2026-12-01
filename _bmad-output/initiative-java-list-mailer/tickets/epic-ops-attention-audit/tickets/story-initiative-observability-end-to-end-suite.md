@@ -8,7 +8,7 @@ after: [5]
 hitl: false
 risk: medium
 refined: true
-status: todo
+status: built
 ---
 
 # Initiative observability end-to-end suite
@@ -83,15 +83,20 @@ Closing **test-profile suite** for epic-ops-attention-audit and cross-epic obser
 - Story #5: Refactor sweep (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- No initiative observability end-to-end suite artifact found
+- AC1 GreenMail-unavailable send failure path not exercised end-to-end in suite
+- Campaign lifecycle AC4–5 validated via hook calls, not integrated send run
+- Blocked/dep: story-ops-logs-complete-with-retention-tracer.md queue failure hooks
 
 ### Evidence
 
-- Searched observability/e2e suite markers
+- mailer/src/test/java/com/listmailer/ops/ObservabilityE2ETest.java — retention + audit samples
+- Suite seeds ops/attention via PersistingOpsHooks directly, not full GreenMail queue failure
+- No test driving Queue→Stop→Requeue→Finished through live CampaignSendService in this class
 
 ## References
 

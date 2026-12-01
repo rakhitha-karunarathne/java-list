@@ -62,15 +62,18 @@ Move **Substitute From** from per list-grant to **per authorized sender**. Add o
 - Story #2: From-domain Issues hold or notify (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- MtsAdminController GrantsBody.substituteFrom + sendingPathId
+- mailer/src/main/resources/db/migration/V38__mts_sender_substitute_and_path.sql
+- mailer/src/main/java/com/listmailer/mts/MtsAuthorizedSenderEntity.java — substituteFrom + sendingPathId
+- mailer/frontend/src/OpsMtsPages.jsx — sender-level fields
 
 ## References
 

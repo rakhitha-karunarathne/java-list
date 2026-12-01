@@ -8,7 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Delete list with optional orphan recipients
@@ -43,13 +43,15 @@ List **detail** (manage grant) can **Delete** the list. A confirmation dialog in
 
 - Story #1: List CRUD with path and footer (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/test/java/com/listmailer/campaigns/CampaignDeleteTest.java
-- Matched in: mailer/src/test/java/com/listmailer/lists/ListDeleteServiceTest.java
+- mailer/src/main/java/com/listmailer/lists/ListsController.java — DELETE with deleteOrphanMembers
+- mailer/src/main/java/com/listmailer/lists/ListDeleteService.java — ongoing campaign guard + orphan purge
+- mailer/frontend/src/ListsMembersPages.jsx — confirm dialog checkbox

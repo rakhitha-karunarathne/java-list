@@ -55,15 +55,18 @@ Compose / Draft edit can optionally select a **Sending Path** for the Campaign. 
 - Story #1: Compose Draft queue GreenMail tracer (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- CampaignsController.applySendingPath / sendingPathId on create+update
+- mailer/src/main/resources/db/migration/V37__campaign_sending_path.sql
+- mailer/src/main/java/com/listmailer/campaigns/CampaignsController.java — applySendingPath + catalog Used By
+- mailer/frontend/src/FeaturePages.jsx — compose sendingPathId
 
 ## References
 

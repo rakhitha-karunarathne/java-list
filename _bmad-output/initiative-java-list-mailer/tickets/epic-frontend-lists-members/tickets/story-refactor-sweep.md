@@ -8,7 +8,7 @@ after: [1, 2, 3]
 hitl: false
 risk: low
 refined: true
-status: todo
+status: built
 ---
 
 # Refactor sweep
@@ -36,16 +36,19 @@ Dedupe table/search/confirm dialogs. No new membership features.
 - Story #5: List detail page sections (settings, members, bulk add) (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Cleanup-only after sibling stories in this frontend epic
-- No separate implementation scope until siblings settle
+- Sweep not marked complete; dedupe of search/confirm called out in story but not finished
+- Blocked/dep: lists-members stories 1–3
 
 ### Evidence
 
-- Refactor sweep leaf; wait on epic siblings
+- mailer/frontend/src/ConfirmDialog.jsx + confirmDelete.js — shared confirm pattern
+- mailer/frontend/src/RecordTable.jsx — shared tables for Lists/Members
+- mailer/frontend/src/ListsMembersPages.jsx — page-specific bulk/search logic remains
 
 ## References
 

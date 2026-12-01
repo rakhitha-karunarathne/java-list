@@ -8,7 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: low
 refined: true
-status: done
+status: built
 ---
 
 # Campaigns index and status filter UI
@@ -51,15 +51,18 @@ status: done
 - External/ref: epic-frontend-shell
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- None validated against current code (no deferred gaps recorded)
+- C8 sidebar primary not explicitly asserted in FE tests beyond navConfig C8 rules
 
 ### Evidence
 
-- Frontend campaigns index exists (prior story status done siblings)
+- mailer/frontend/src/CampaignPages.jsx — StatusBadge, status filter, row→detail, optional index Stop
+- mailer/frontend/src/campaignStatus.js + campaignStatus.test.mjs — filter and Stop eligibility
+- mailer/frontend/src/FeaturePages.jsx — MainView case 'campaigns'
 
 ## References
 

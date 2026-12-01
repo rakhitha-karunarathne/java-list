@@ -8,7 +8,7 @@ after: [7]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Admin notice Bounces Processed
@@ -40,12 +40,15 @@ When a bounce **process** run disables at least one member, email every enabled 
 - Story #7: Bounce Processing Log (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Admin notice email for Bounces Processed may be incomplete
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Admin notice stories clustered; verify each template/trigger
+- mailer/src/main/java/com/listmailer/bounce/BounceProcessService.java — Bounces Processed notice
+- mailer/src/test/java/com/listmailer/bounce/BounceProcessServiceTest.java
+- Skipped idle run sends no notice (same test file)

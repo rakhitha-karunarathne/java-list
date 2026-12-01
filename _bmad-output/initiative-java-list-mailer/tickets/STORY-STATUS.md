@@ -1,13 +1,14 @@
 # Story status index
 
 Generated from story leaf frontmatter after code validation (2026-12-01).
+Refined with explore-agent backend/frontend checks.
 
 | Epic | Id | Status | Story |
 | --- | --- | --- | --- |
 | epic-bounce-processing | 3 | done | Bounce correlation ladder and safety |
 | epic-bounce-processing | 2 | done | Bounce mailbox poll schedule |
 | epic-bounce-processing | 6 | done | Bounce messages list API |
-| epic-bounce-processing | 7 | built | Bounce process skips when no new correlated bounces |
+| epic-bounce-processing | 7 | done | Bounce process skips when no new correlated bounces |
 | epic-bounce-processing | 4 | done | Daily hard soft bounce process |
 | epic-bounce-processing | 1 | done | mailbox-query IMAP utility tracer |
 | epic-bounce-processing | 5 | done | Refactor sweep |
@@ -31,76 +32,76 @@ Generated from story leaf frontmatter after code validation (2026-12-01).
 | epic-catalogs-parameters | 3 | done | Footers catalog |
 | epic-catalogs-parameters | 4 | done | Notice sending path |
 | epic-catalogs-parameters | 5 | done | Parameters Admin UI descriptions and seeds |
-| epic-catalogs-parameters | 12 | built | Public /dl cache max-age hours parameter |
+| epic-catalogs-parameters | 12 | done | Public /dl cache max-age hours parameter |
 | epic-catalogs-parameters | 6 | done | Refactor sweep |
-| epic-catalogs-parameters | 10 | built | Secrets active key version and 1024 key slots |
-| epic-catalogs-parameters | 7 | built | Sending path return-path email |
+| epic-catalogs-parameters | 10 | done | Secrets active key version and 1024 key slots |
+| epic-catalogs-parameters | 7 | done | Sending path return-path email |
 | epic-catalogs-parameters | 9 | done | Sending path VERP enabled |
 | epic-catalogs-parameters | 1 | done | Sending paths catalog tracer |
 | epic-catalogs-parameters | 11 | done | Site title parameter (nav + MFA issuer) |
 | epic-frontend-campaigns | 6 | done | Campaign detail lists, send stats, and recipients |
 | epic-frontend-campaigns | 2 | built | Campaign detail Stop Requeue Add List UI |
-| epic-frontend-campaigns | 1 | done | Campaigns index and status filter UI |
+| epic-frontend-campaigns | 1 | built | Campaigns index and status filter UI |
 | epic-frontend-campaigns | 5 | done | Compose attachments and testing sections |
 | epic-frontend-campaigns | 3 | built | Compose Clearwater polish and test send UI |
 | epic-frontend-campaigns | 8 | done | Compose Queue opens the campaign |
 | epic-frontend-campaigns | 7 | done | Edit a Draft campaign from Compose |
 | epic-frontend-campaigns | 9 | done | Search campaign recipients by email and status |
-| epic-frontend-campaigns | 4 | todo | Refactor sweep |
+| epic-frontend-campaigns | 4 | built | Refactor sweep |
 | epic-frontend-catalogs | 2 | built | Bounce mailboxes and Notice path UI |
 | epic-frontend-catalogs | 7 | done | Connection field order and Bounce Test Connection |
 | epic-frontend-catalogs | 6 | done | Mail server connection test for Sending Paths and MTS Inboxes |
 | epic-frontend-catalogs | 10 | done | My Account self-service (password and MFA) |
 | epic-frontend-catalogs | 9 | done | Page sections: title cards, Used By, MTS inbox, Compose |
-| epic-frontend-catalogs | 3 | done | Parameters Admin page UI |
-| epic-frontend-catalogs | 5 | todo | Refactor sweep |
-| epic-frontend-catalogs | 1 | done | Sending paths and Footers index-detail UI |
+| epic-frontend-catalogs | 3 | built | Parameters Admin page UI |
+| epic-frontend-catalogs | 5 | built | Refactor sweep |
+| epic-frontend-catalogs | 1 | built | Sending paths and Footers index-detail UI |
 | epic-frontend-catalogs | 8 | done | User detail page sections (Account, List Grants, Security) |
-| epic-frontend-catalogs | 11 | built | User display time zone (My Account + client timestamps) |
+| epic-frontend-catalogs | 11 | done | User display time zone (My Account + client timestamps) |
 | epic-frontend-catalogs | 4 | built | Users index detail and Security MFA panel |
 | epic-frontend-lists-members | 5 | done | List detail page sections (settings, members, bulk add) |
-| epic-frontend-lists-members | 1 | done | Lists index detail and bulk add UI |
+| epic-frontend-lists-members | 1 | built | Lists index detail and bulk add UI |
 | epic-frontend-lists-members | 3 | built | Member enable disable and consent request UI |
-| epic-frontend-lists-members | 2 | done | Members searchable index and detail UI |
-| epic-frontend-lists-members | 4 | todo | Refactor sweep |
+| epic-frontend-lists-members | 2 | built | Members searchable index and detail UI |
+| epic-frontend-lists-members | 4 | built | Refactor sweep |
 | epic-frontend-ops-mts | 11 | built | Bounce Messages index UI |
 | epic-frontend-ops-mts | 3 | built | Drop log and global blocks UI |
 | epic-frontend-ops-mts | 2 | built | From-domain Issues UI distinct from Drop |
-| epic-frontend-ops-mts | 6 | todo | Frontend Clearwater end-to-end walkthrough suite |
+| epic-frontend-ops-mts | 6 | built | Frontend Clearwater end-to-end walkthrough suite |
 | epic-frontend-ops-mts | 9 | done | Delete MTS inbox (cascade) and confirm all destructive deletes |
 | epic-frontend-ops-mts | 1 | built | MTS inbox detail senders and mappings UI |
 | epic-frontend-ops-mts | 7 | done | MTS inbox edit and per-sender list grants |
 | epic-frontend-ops-mts | 8 | done | MTS index is Inboxes only (no mappings overview) |
 | epic-frontend-ops-mts | 4 | built | Ops Attention Audit Clearwater polish |
 | epic-frontend-ops-mts | 10 | done | Poll one mailbox now |
-| epic-frontend-ops-mts | 5 | todo | Refactor sweep |
+| epic-frontend-ops-mts | 5 | built | Refactor sweep |
 | epic-frontend-shell | 1 | done | Clearwater shell and role-aware sidebar tracer |
-| epic-frontend-shell | 4 | built | Collapsible nav categories; Campaigns before Lists |
+| epic-frontend-shell | 4 | done | Collapsible nav categories; Campaigns before Lists |
 | epic-frontend-shell | 3 | todo | Refactor sweep |
 | epic-frontend-shell | 2 | done | Sign-in and MFA step-up UI |
 | epic-lists-members | 2 | done | Bulk-paste add members |
-| epic-lists-members | 7 | built | Delete list with optional orphan recipients |
+| epic-lists-members | 7 | done | Delete list with optional orphan recipients |
 | epic-lists-members | 1 | done | List CRUD with path and footer |
 | epic-lists-members | 4 | done | Member enable disable and detail |
 | epic-lists-members | 3 | done | Members index searchable scoped |
 | epic-lists-members | 5 | done | Re-enable rules with confirm |
 | epic-lists-members | 6 | done | Refactor sweep |
 | epic-mail-to-send | 3 | built | Auth spam DMARC outcome matrix |
-| epic-mail-to-send | 4 | built | Drop log and global blocks |
+| epic-mail-to-send | 4 | done | Drop log and global blocks |
 | epic-mail-to-send | 2 | built | From-domain Issues hold or notify |
 | epic-mail-to-send | 1 | done | MTS inbox mappings create Queued campaign tracer |
 | epic-mail-to-send | 7 | done | MTS sender-level Substitute From and Sending Path |
-| epic-mail-to-send | 5 | built | MTS Used By on catalog references |
+| epic-mail-to-send | 5 | done | MTS Used By on catalog references |
 | epic-mail-to-send | 6 | done | Refactor sweep |
-| epic-ops-attention-audit | 13 | built | Admin notice Bounces Processed |
-| epic-ops-attention-audit | 14 | built | Admin notice Bounce(s) Received |
-| epic-ops-attention-audit | 15 | built | Admin notice Campaign Queued |
-| epic-ops-attention-audit | 12 | built | Admin notice Queue Processed |
+| epic-ops-attention-audit | 13 | done | Admin notice Bounces Processed |
+| epic-ops-attention-audit | 14 | done | Admin notice Bounce(s) Received |
+| epic-ops-attention-audit | 15 | done | Admin notice Campaign Queued |
+| epic-ops-attention-audit | 12 | done | Admin notice Queue Processed |
 | epic-ops-attention-audit | 3 | done | Append-only Audit with Campaign status events |
 | epic-ops-attention-audit | 2 | done | Attention inbox by role |
 | epic-ops-attention-audit | 7 | done | Bounce Processing Log |
-| epic-ops-attention-audit | 4 | todo | C8 detail-not-nav IA verification |
-| epic-ops-attention-audit | 6 | todo | Initiative observability end-to-end suite |
+| epic-ops-attention-audit | 4 | done | C8 detail-not-nav IA verification |
+| epic-ops-attention-audit | 6 | built | Initiative observability end-to-end suite |
 | epic-ops-attention-audit | 9 | done | Mail-To-Send Processing Log |
 | epic-ops-attention-audit | 1 | built | Ops Logs complete with retention tracer |
 | epic-ops-attention-audit | 10 | done | Enable or disable each processing log |
@@ -120,13 +121,13 @@ Generated from story leaf frontmatter after code validation (2026-12-01).
 | epic-unsubscribe-consent | 1 | done | HTTPS unsubscribe opaque token tracer |
 | epic-unsubscribe-consent | 2 | done | List-Unsubscribe-Post and scoped visibility |
 | epic-unsubscribe-consent | 5 | done | Refactor sweep |
-| epic-users-access | 9 | built | Delete user and grants |
+| epic-users-access | 9 | done | Delete user and grants |
 | epic-users-access | 1 | done | Install Admin and real JWT auth |
 | epic-users-access | 8 | done | MFA enroll TOTP QR code |
 | epic-users-access | 5 | done | MFA mandatory Parameter enforcement |
-| epic-users-access | 10 | built | Password change requires MFA when enrolled |
+| epic-users-access | 10 | done | Password change requires MFA when enrolled |
 | epic-users-access | 3 | done | Per-list manage and send grants |
 | epic-users-access | 6 | done | Refactor sweep |
 | epic-users-access | 2 | done | Roles Admin List manager List sender |
 | epic-users-access | 4 | done | TOTP enroll unenroll and login challenge |
-| epic-users-access | 7 | built | User receive notification emails preference |
+| epic-users-access | 7 | done | User receive notification emails preference |

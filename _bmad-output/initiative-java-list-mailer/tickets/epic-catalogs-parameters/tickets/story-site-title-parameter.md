@@ -41,12 +41,15 @@ Admins managing several List Mailer deployments need a distinct **website title*
 - Story #5: Parameters Admin UI descriptions and seeds (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- PublicSiteController.siteTitle + SiteTitles.resolve
+- mailer/src/main/java/com/listmailer/parameters/ParameterDefinitions.java — site.title first seed
+- mailer/src/main/java/com/listmailer/kernel/web/PublicSiteController.java — GET /api/public/site-title
+- mailer/src/test/java/com/listmailer/users/MfaServiceSiteTitleTest.java — TOTP issuer

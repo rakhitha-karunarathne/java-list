@@ -8,7 +8,7 @@ after: [2, 3]
 hitl: false
 risk: medium
 refined: true
-status: built
+status: done
 ---
 
 # Delete user and grants
@@ -48,12 +48,15 @@ Admin **Users & Grants** detail can **Delete** an operator account. Confirmation
 - Story #2: Roles Admin List manager List sender (same epic)
 - Story #3: Per-list manage and send grants (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `done`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
-- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js
+- mailer/src/main/java/com/listmailer/users/UsersAdminController.java — DELETE with last-admin/self guards
+- Cascade grants, backup codes, TOTP secret via SecretStore
+- mailer/frontend/src/UsersPages.jsx — detail-only delete flow

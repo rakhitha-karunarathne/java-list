@@ -42,12 +42,15 @@ Regular scheduled and admin queries (bounce correlate/process, send queue, list 
 
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `done`_
+_Status: `done`_ (refined from explore-agent code check)
 
 - None validated against current code (no deferred gaps recorded)
 
 ### Evidence
 
 - mailer/src/main/resources/db/migration/V45__hot_path_indexes.sql
+- mailer/src/test/java/com/listmailer/kernel/HotPathIndexesMigrationTest.java
+- docs/db-indexes.md referenced from migration header

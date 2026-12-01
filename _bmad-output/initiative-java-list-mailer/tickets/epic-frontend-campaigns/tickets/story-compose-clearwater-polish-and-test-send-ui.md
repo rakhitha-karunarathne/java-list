@@ -56,16 +56,20 @@ Bring Compose to Clearwater: editor + preview HTML/Text tabs in sync; multi-list
 
 - Story #1: Campaigns index and status filter UI (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Editor+preview stacked cards only; no side-by-side layout at wide breakpoints (index.css)
+- Test send UI shows sent count only; API TestSendResult has no skip counts (AC wants sent/skip)
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/App.jsx
-- Matched in: mailer/frontend/src/FeaturePages.jsx
+- mailer/frontend/src/FeaturePages.jsx — Compose preview tabs, multi-list reorder, Save Draft/Queue, test-send
+- mailer/frontend/src/fieldHelp.js — bounce-disable disclosure on testAddresses
+- mailer/src/main/java/com/listmailer/campaigns/CampaignsController.java — /test-send, queue POST
+
 ## References
 
 - parent — epic-frontend-campaigns.md

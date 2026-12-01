@@ -8,7 +8,7 @@ after: [1, 2, 3, 4]
 hitl: false
 risk: low
 refined: true
-status: todo
+status: built
 ---
 
 # Refactor sweep
@@ -36,16 +36,19 @@ Share filterable log table component across Ops/Drop/Audit. No new ops features.
 - Story #4: Ops Attention Audit Clearwater polish (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Cleanup-only after sibling stories in this frontend epic
-- No separate implementation scope until siblings settle
+- Shared filterable log table across Ops/Drop/Audit not implemented as one component
+- Blocked/dep: ops-mts stories 1–4
 
 ### Evidence
 
-- Refactor sweep leaf; wait on epic siblings
+- mailer/frontend/src/RecordTable.jsx + MailboxPollPanel.jsx — partial log table reuse
+- mailer/frontend/src/OpsMtsPages.jsx — separate Drop/Issues/Ops table configs
+- mailer/frontend/src/FeaturePages.jsx — Attention/Ops/Audit not unified component
 
 ## References
 

@@ -8,7 +8,7 @@ after: [1, 2, 3]
 hitl: false
 risk: low
 refined: true
-status: todo
+status: built
 ---
 
 # Refactor sweep
@@ -36,16 +36,20 @@ Share status badge component; tidy Compose state. No new campaign features.
 - Story #5: Compose attachments and testing sections (same epic)
 
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `todo`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Cleanup-only after sibling stories in this frontend epic
-- No separate implementation scope until siblings settle
+- No dedicated refactor pass / checklist closure in story file
+- Compose state not tidied per sweep description
+- Blocked/dep: epic-frontend-campaigns stories 1–3 feature-complete enough to sweep
 
 ### Evidence
 
-- Refactor sweep leaf; wait on epic siblings
+- mailer/frontend/src/CampaignPages.jsx — exported StatusBadge shared with Compose
+- mailer/frontend/src/campaignStatus.test.mjs — smoke helpers for filter/stop rules
+- mailer/frontend/src/FeaturePages.jsx — large Compose state still inline
 
 ## References
 

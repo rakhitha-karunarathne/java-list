@@ -65,16 +65,20 @@ Rename sidebar **Bounce Log** → **Bounce Messages** and replace the stub page 
 
 - Story #10: Poll one mailbox now (same epic)
 
+
 ## Open items (code-validated 2026-12-01)
 
-_Status: `built`_
+_Status: `built`_ (refined from explore-agent code check)
 
-- Core symbols found; confirm full ACs before marking done
+- Index table missing mock columns Class, Error, Correlated? (detail view has class/error; list view partial)
+- Attention Open Bounce navigates to #bounces id; no auto-focus filter beyond detail route
 
 ### Evidence
 
-- Matched in: mailer/frontend/src/CampaignPages.jsx
-- Matched in: mailer/frontend/src/CatalogPages.jsx
+- mailer/frontend/src/navConfig.js — label Bounce Messages; hideForSender
+- mailer/frontend/src/OpsMtsPages.jsx — BounceMessagesPage /api/bounce-events filters + run process
+- mailer/src/main/java/com/listmailer/bounce/BounceEventsController.java — list API with filter + correlated flag
+
 ## References
 
 - prd — FR-25 visibility; FR-26 bounce list UI / extracted error; FR-8 Attention → bounce log
