@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # MTS inbox detail senders and mappings UI
@@ -41,6 +42,21 @@ Upgrade Mail-to-send index; inbox detail for IMAP settings, authorized senders, 
 - Auth/spam matrix not editable beyond existing Parameters/thresholds if any API exists — no invented UI.
 - Out: Drop/Issues (stories 2–3).
 
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/confirmDelete.test.js
+- Matched in: mailer/frontend/src/ConnectionTest.jsx
 ## References
 
 - parent — epic-frontend-ops-mts.md

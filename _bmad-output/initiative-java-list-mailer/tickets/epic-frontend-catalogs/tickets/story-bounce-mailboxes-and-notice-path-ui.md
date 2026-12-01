@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Bounce mailboxes and Notice path UI
@@ -48,6 +49,21 @@ Bounce mailboxes index → detail (IMAP host/port/creds, poll interval, enabled)
 - No bounce correlation UI here.
 - Out: Drop log / Issues (ops-mts FE epic).
 
+
+## Dependencies
+
+- Story #1: Sending paths and Footers index-detail UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/CatalogPages.jsx
+- Matched in: mailer/frontend/src/ConnectionTest.jsx
 ## References
 
 - parent — epic-frontend-catalogs.md

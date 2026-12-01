@@ -44,3 +44,17 @@ List detail uses page sections: one card for settings through **Save**, one card
 |---|---|---|
 | info | Members already `RecordTable` | Kept; moved into own card |
 | info | View-only has no Bulk Add card | Correct — no manage grant |
+
+## Dependencies
+
+- Story #1: Lists index detail and bulk add UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

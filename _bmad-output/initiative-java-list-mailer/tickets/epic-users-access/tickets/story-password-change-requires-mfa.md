@@ -8,6 +8,7 @@ after: [4]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Password change requires MFA when enrolled
@@ -37,3 +38,18 @@ If the operator has MFA enabled, changing password on My Account must include a 
 
 - In: `POST /api/me/password` + My Account password UI; `/api/me` exposes whether MFA is enabled  
 - Out: Multi-device MFA; Admin MFA reset; requiring MFA for time-zone or other My Account fields
+
+## Dependencies
+
+- Story #4: TOTP enroll unenroll and login challenge (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/users/MeAccountControllerTest.java
+- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js

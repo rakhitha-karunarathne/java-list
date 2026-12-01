@@ -8,6 +8,7 @@ after: [3]
 hitl: true
 risk: high
 refined: true
+status: built
 ---
 
 # Users index detail and Security MFA panel
@@ -47,6 +48,21 @@ Admin **Users** index → User detail (email, role, enabled, list grants). **Sec
 - Consume `/api/users/**` and MFA endpoints only.
 - Out: List manager self-service profile beyond what API allows.
 
+
+## Dependencies
+
+- Story #3: Parameters Admin page UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/CatalogPages.jsx
+- Matched in: mailer/frontend/src/FeaturePages.jsx
 ## References
 
 - parent — epic-frontend-catalogs.md

@@ -8,6 +8,7 @@ after: [1, 2, 3, 4]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # Refactor sweep
@@ -29,6 +30,23 @@ Cleanup-only pass across unsubscribe, consent, and notice-mail integration after
 - Must not change: epic-campaigns-send per-send token issuance or list-set snapshot rules.
 - Out: new features, preference center, Audit UI (epic-ops-attention-audit).
 
+
+## Dependencies
+
+- Story #1: HTTPS unsubscribe opaque token tracer (same epic)
+- Story #2: List-Unsubscribe-Post and scoped visibility (same epic)
+- Story #3: Consent clear-unsub via notice-mail (same epic)
+- Story #4: Expired and already-unsubscribed paths (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-unsubscribe-consent/epic-unsubscribe-consent.md

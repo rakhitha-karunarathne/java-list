@@ -8,6 +8,7 @@ after: [5]
 hitl: true
 risk: medium
 refined: true
+status: todo
 ---
 
 # Frontend Clearwater end-to-end walkthrough suite
@@ -31,6 +32,25 @@ Closing gate for frontend epics: documented walkthrough (and light automated che
 
 - Does not re-test backend bounce/MTS matrices.
 - Out: full Playwright suite unless already in repo — prefer checklist + few smoke tests.
+
+
+## Dependencies
+
+- Story #5: Refactor sweep (same epic)
+- Story #7: MTS inbox edit and per-sender list grants (same epic)
+- Story #8: MTS index is Inboxes only (no mappings overview) (same epic)
+- Story #9: Delete MTS inbox (cascade) and confirm all destructive deletes (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `todo`_
+
+- No dedicated Clearwater walkthrough e2e suite found under mailer/
+
+### Evidence
+
+- Searched for playwright/cypress/walkthrough suite
 
 ## References
 

@@ -8,6 +8,7 @@ after: [epic-campaigns-send]
 hitl: true
 risk: high
 refined: true
+status: done
 ---
 
 # HTTPS unsubscribe opaque token tracer
@@ -31,6 +32,20 @@ End-to-end tracer: a Campaign send embeds one HTTPS `/unsubscribe/<opaque token>
 - Must not change: consent clear-unsub or notice-mail flows (later stories in this epic).
 - Out: preference center; public subscribe.
 
+
+## Dependencies
+
+- External/ref: epic-campaigns-send
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-unsubscribe-consent/epic-unsubscribe-consent.md

@@ -8,6 +8,7 @@ after: [1, 2, 3, 4]
 hitl: false
 risk: low
 refined: true
+status: todo
 ---
 
 # Refactor sweep
@@ -25,6 +26,26 @@ Share index/detail table patterns and Used By component across catalog pages. No
 ## Boundaries
 
 - Out: Lists/Members/Campaigns UIs.
+
+
+## Dependencies
+
+- Story #1: Sending paths and Footers index-detail UI (same epic)
+- Story #2: Bounce mailboxes and Notice path UI (same epic)
+- Story #3: Parameters Admin page UI (same epic)
+- Story #4: Users index detail and Security MFA panel (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `todo`_
+
+- Cleanup-only after sibling stories in this frontend epic
+- No separate implementation scope until siblings settle
+
+### Evidence
+
+- Refactor sweep leaf; wait on epic siblings
 
 ## References
 

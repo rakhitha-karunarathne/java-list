@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Campaign detail Stop Requeue Add List UI
@@ -46,6 +47,21 @@ Campaign detail: status badge, sent/open stats as API returns, **Stop**, **Reque
 - No queue algorithm changes.
 - Out: per-recipient queue browser (unless API already exposes and is trivial).
 
+
+## Dependencies
+
+- Story #1: Campaigns index and status filter UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/CampaignPages.jsx
+- Matched in: mailer/frontend/src/campaignStatus.js
 ## References
 
 - parent — epic-frontend-campaigns.md

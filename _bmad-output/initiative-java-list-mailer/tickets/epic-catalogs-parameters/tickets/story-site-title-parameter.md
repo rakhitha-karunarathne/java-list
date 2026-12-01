@@ -8,6 +8,7 @@ after: [5]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Site title parameter (nav + MFA issuer)
@@ -34,3 +35,18 @@ Admins managing several List Mailer deployments need a distinct **website title*
 
 - In: ParameterKeys/Definitions seed + order; MFA setup issuer; Shell brand; LoginCard; public GET for title; user-guide  
 - Out: Changing JWT issuer string; renaming the product in docs beyond operator-facing title; nav collapse/reorder (separate story)
+
+## Dependencies
+
+- Story #5: Parameters Admin UI descriptions and seeds (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- PublicSiteController.siteTitle + SiteTitles.resolve

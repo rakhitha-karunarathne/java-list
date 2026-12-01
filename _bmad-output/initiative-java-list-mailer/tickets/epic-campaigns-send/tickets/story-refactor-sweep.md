@@ -7,6 +7,7 @@ after: [1, 2, 3, 4, 5, 6, 7, 8]
 hitl: false
 risk: low
 refined: true
+status: built
 ---
 
 # Refactor sweep
@@ -38,6 +39,27 @@ Internal cleanup after feature stories land: naming, duplication, and dead code 
 - Must not change: acceptance behavior defined in stories 1–8 except bug fixes explicitly tagged in the sweep PR description.
 - Must not change: Flyway schema unless purely cosmetic rename with no behavior change (avoid in sweep).
 
+
+## Dependencies
+
+- Story #1: Compose Draft queue GreenMail tracer (same epic)
+- Story #2: Multi-list dedupe and content compose (same epic)
+- Story #3: Test send from compose (same epic)
+- Story #4: Stop and Requeue lifecycle (same epic)
+- Story #5: Blob storage and public dl (same epic)
+- Story #6: Send-queue throttle and schedules (same epic)
+- Story #7: Image-fetch modes SSRF and payload ceilings (same epic)
+- Story #8: Open pixel reporting and opaque send tokens (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

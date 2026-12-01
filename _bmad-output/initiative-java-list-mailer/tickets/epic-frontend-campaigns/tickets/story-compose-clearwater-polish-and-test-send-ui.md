@@ -8,6 +8,7 @@ after: [1]
 hitl: true
 risk: medium
 refined: true
+status: built
 ---
 
 # Compose Clearwater polish and test send UI
@@ -50,6 +51,21 @@ Bring Compose to Clearwater: editor + preview HTML/Text tabs in sync; multi-list
 - Replace/upgrade existing App.jsx Compose; do not fork a second compose.
 - Out: visual HTML WYSIWYG beyond textarea + preview unless already trivial.
 
+
+## Dependencies
+
+- Story #1: Campaigns index and status filter UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/App.jsx
+- Matched in: mailer/frontend/src/FeaturePages.jsx
 ## References
 
 - parent — epic-frontend-campaigns.md

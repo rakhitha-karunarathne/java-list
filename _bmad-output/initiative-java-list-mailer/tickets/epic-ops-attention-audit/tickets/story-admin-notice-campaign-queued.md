@@ -8,6 +8,7 @@ after: [12]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Admin notice Campaign Queued
@@ -33,3 +34,18 @@ When a campaign transitions to **Queued**, email every enabled Admin with Receiv
 
 - In: `CampaignSendService.queueAndSend`  
 - Out: test send; Draft save without queue
+
+## Dependencies
+
+- Story #12: Admin notice Queue Processed (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Admin notice email for Campaign Queued may be incomplete
+
+### Evidence
+
+- Admin notice stories clustered; verify each template/trigger

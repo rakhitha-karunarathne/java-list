@@ -8,6 +8,7 @@ after: [2]
 hitl: false
 risk: low
 refined: true
+status: built
 ---
 
 # User receive notification emails preference
@@ -38,3 +39,18 @@ The auto-seeded bootstrap Admin (`MAILER_BOOTSTRAP_EMAIL`, default `admin@exampl
 
 - In: `users.receive_notification_emails`; AdminNoticeMail filter; Me + Users API/UI; bootstrap seed  
 - Out: Changing consent/MTS notices to members/senders (those are not user-account notices)
+
+## Dependencies
+
+- Story #2: Roles Admin List manager List sender (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/noticemail/AdminNoticeMailTest.java
+- Matched in: mailer/src/test/java/com/listmailer/users/InstallAdminConfigTest.java

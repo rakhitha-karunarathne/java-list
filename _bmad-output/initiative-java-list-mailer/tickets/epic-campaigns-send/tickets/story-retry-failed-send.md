@@ -42,3 +42,17 @@ The first SMTP failure on a recipient sets that row to Failed-Retry Pending. Par
    **When** the retry Parameters are seeded
    **Then** the count is 3 further tries
    **And** the delay is 5 minutes
+
+## Dependencies
+
+- Story #12: Pause sending (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

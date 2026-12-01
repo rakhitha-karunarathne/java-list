@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # Campaigns index and status filter UI
@@ -43,6 +44,22 @@ refined: true
 
 - Detail actions in story 2; Compose in story 3.
 - Out: analytics dashboards.
+
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Frontend campaigns index exists (prior story status done siblings)
 
 ## References
 

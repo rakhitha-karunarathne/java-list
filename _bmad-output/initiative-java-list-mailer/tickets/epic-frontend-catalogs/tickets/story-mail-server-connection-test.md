@@ -51,6 +51,20 @@ Request (SMTP): `{ host, port, username, password?, useTls, pathId? }`
 Request (IMAP): `{ host, port, username, password?, useSsl, inboxId? }`  
 Response `200`: `{ "ok": true }` or `{ "ok": false, "message": "…" }`
 
+
+## Dependencies
+
+- Story #1: Sending paths and Footers index-detail UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE — Test Connection pattern

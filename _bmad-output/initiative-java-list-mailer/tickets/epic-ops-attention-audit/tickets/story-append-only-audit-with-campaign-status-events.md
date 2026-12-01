@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Append-only Audit with Campaign status events
@@ -86,6 +87,22 @@ Complete the single **append-only Audit** log: durable, immutable rows for opera
 - Must not change: Campaign lifecycle rules, token crypto, or bounce disable algorithms (C3).
 - Must not duplicate: Ops Logs job traces (story 1); Attention inbox (story 2).
 - Out: SIEM export; Audit row editing or operator delete (epic Boundaries).
+
+
+## Dependencies
+
+- Story #1: Ops Logs complete with retention tracer (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Audit package / campaign status audit events
 
 ## References
 

@@ -8,6 +8,7 @@ after: [4]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # MFA enroll TOTP QR code
@@ -32,3 +33,18 @@ When an operator starts MFA enrollment on **My Account**, show a **QR code** for
 
 - In: My Account MFA enroll panel; client-side QR from `otpAuthUrl`  
 - Out: Changing TOTP algorithm, server-side QR PNG, third-party QR APIs
+
+## Dependencies
+
+- Story #4: TOTP enroll unenroll and login challenge (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- TOTP/MFA enroll paths present (users-access epic)

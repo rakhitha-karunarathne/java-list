@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Auth spam DMARC outcome matrix
@@ -87,6 +88,21 @@ Mail-to-send evaluates authorized and stranger mail in a fixed order: SPF/DKIM/D
 - From-domain Issues (story 2) remain separate from auth/spam Drop reasons.
 - Blocked sender/domain checks after auth (story 4) short-circuit before Campaign creation.
 
+
+## Dependencies
+
+- Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/test/java/com/listmailer/mts/MtsGateServiceTest.java
+- Matched in: mailer/src/main/java/com/listmailer/mts/MtsGateService.java
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

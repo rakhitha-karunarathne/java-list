@@ -8,6 +8,7 @@ after: [6]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Open pixel reporting and opaque send tokens
@@ -59,6 +60,20 @@ HTML campaigns embed a tracking pixel served asynchronously so SMTP is not block
 - Must not change: unsubscribe/consent handler behavior (later epic); this story only issues matching token/url shapes.
 - Must not change: test-send exclusion from Campaign stats (story 3) or click tracking (out of scope).
 
+
+## Dependencies
+
+- Story #6: Send-queue throttle and schedules (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

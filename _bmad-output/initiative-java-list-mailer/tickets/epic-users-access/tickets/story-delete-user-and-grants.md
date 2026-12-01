@@ -8,6 +8,7 @@ after: [2, 3]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Delete user and grants
@@ -41,3 +42,18 @@ Admin **Users & Grants** detail can **Delete** an operator account. Confirmation
 
 - In: `DELETE /api/users/{id}`; Users detail `confirmDelete`; cascade grants + MFA data  
 - Out: Soft-delete; deleting audit/ops log history that mentions the email; self-service account deletion on My Account
+
+## Dependencies
+
+- Story #2: Roles Admin List manager List sender (same epic)
+- Story #3: Per-list manage and send grants (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/src/main/resources/static/assets/index-CygG7ljz.js

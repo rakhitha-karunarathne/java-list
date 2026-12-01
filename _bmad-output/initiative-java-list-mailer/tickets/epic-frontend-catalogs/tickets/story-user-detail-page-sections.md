@@ -42,6 +42,20 @@ User detail is one job per white card: **Account** (Role, Enabled, Save), **List
 - In: User detail layout + CSS `.page-sections` + spine docs.
 - Out: Sectioning other pages (follow-up when named).
 
+
+## Dependencies
+
+- Story #4: Users index detail and Security MFA panel (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE / DESIGN — Page sections

@@ -8,6 +8,7 @@ after: [7]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Sending path VERP enabled
@@ -36,3 +37,18 @@ Move **VERP Enabled** off global Parameters onto each **Sending Path**. Operator
 
 - In: `sending_paths.verp_enabled`; send + SMTP envelope; bounce correlation; UI/docs; drop Parameter  
 - Out: Changing non-VERP correlation ladder steps beyond gating/use of VERP
+
+## Dependencies
+
+- Story #7: Sending path return-path email (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- SendingPathEntity.verpEnabled + SendingPathsController

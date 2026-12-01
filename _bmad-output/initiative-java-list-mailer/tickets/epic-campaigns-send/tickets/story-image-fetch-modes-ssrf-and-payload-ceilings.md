@@ -8,6 +8,7 @@ after: [5]
 hitl: false
 risk: high
 refined: true
+status: built
 ---
 
 # Image-fetch modes SSRF and payload ceilings
@@ -61,6 +62,21 @@ Campaign compose can pull remote images under Off, Best Effort, or Mandatory fet
 - Must not change: public `/dl` routing contract (story 5) or pixel token shapes (story 8).
 - Must not change: dedupe or first-list Sending path (story 2).
 
+
+## Dependencies
+
+- Story #5: Blob storage and public dl (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Blob CDN TTL restart on Finished Requeue not tracked yet.
+- Deferred: Blob CDN TTL restart on Finished Requeue not tracked yet.
+
+### Evidence
+
+- Prior status from plan: built
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-campaigns-send/epic-campaigns-send.md

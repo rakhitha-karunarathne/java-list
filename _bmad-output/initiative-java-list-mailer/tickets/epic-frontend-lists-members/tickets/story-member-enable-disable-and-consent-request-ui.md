@@ -8,6 +8,7 @@ after: [2]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Member enable disable and consent request UI
@@ -45,6 +46,21 @@ Member detail actions: global enable/disable with confirm per product rules; req
 - No HTTPS approve page redesign (public `/approve/**` already exists).
 - Out: inventing email preview of notice body beyond link confirmation.
 
+
+## Dependencies
+
+- Story #2: Members searchable index and detail UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/README.md
+- Matched in: mailer/frontend/src/CatalogPages.jsx
 ## References
 
 - parent — epic-frontend-lists-members.md

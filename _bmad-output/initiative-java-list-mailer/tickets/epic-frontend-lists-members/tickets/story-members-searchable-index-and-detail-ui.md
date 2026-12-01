@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # Members searchable index and detail UI
@@ -41,6 +42,22 @@ Sidebar **Members** searchable index; row → Member detail with enabled status 
 
 - Enable/disable + consent actions in story 3.
 - Out: click tracking timeline (V1 out).
+
+
+## Dependencies
+
+- Story #1: Lists index detail and bulk add UI (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Members frontend pages present
 
 ## References
 

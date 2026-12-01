@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: true
 risk: medium
 refined: true
+status: built
 ---
 
 # Ops Attention Audit Clearwater polish
@@ -44,6 +45,21 @@ Replace tracer Ops/Attention/Audit views with Clearwater tables: Ops index → d
 - No new ops categories.
 - Out: push notifications.
 
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/App.jsx
+- Matched in: mailer/frontend/src/CatalogPages.jsx
 ## References
 
 - parent — epic-frontend-ops-mts.md

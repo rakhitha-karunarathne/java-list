@@ -8,6 +8,7 @@ after: [epic-campaigns-send]
 hitl: true
 risk: high
 refined: true
+status: done
 ---
 
 # mailbox-query IMAP utility tracer
@@ -54,6 +55,20 @@ Introduce the shared **mailbox-query** utility for IMAP: connect, list, and stre
 - Must not implement: POP3 or parallel multi-inbox polls within one poller (epic C2, architecture AD-12).
 - Must not change: send-queue correlation field writes (epic-campaigns-send); this story only consumes IMAP.
 
+
+## Dependencies
+
+- External/ref: epic-campaigns-send
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-bounce-processing/epic-bounce-processing.md

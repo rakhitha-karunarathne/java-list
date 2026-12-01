@@ -8,6 +8,7 @@ after: [1]
 hitl: false
 risk: medium
 refined: true
+status: built
 ---
 
 # Drop log and global blocks UI
@@ -43,6 +44,21 @@ Drop log combined + per-mailbox filter (inbox config link pre-filters). Row show
 - No courtesy-reject UI (strangers stay silent — display only).
 - Out: Issues (story 2).
 
+
+## Dependencies
+
+- Story #1: MTS inbox detail senders and mappings UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `built`_
+
+- Core symbols found; confirm full ACs before marking done
+
+### Evidence
+
+- Matched in: mailer/frontend/src/ConfirmDialog.jsx
+- Matched in: mailer/frontend/src/FeaturePages.jsx
 ## References
 
 - parent — epic-frontend-ops-mts.md

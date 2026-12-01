@@ -44,6 +44,20 @@ Logged-in users manage their own account on **My Account**: change password in o
 - In: `POST /api/me/password`, My Account page, header link, scrollable sidebar item, User detail without MFA, EXPERIENCE / DESIGN.
 - Out: Admin resetting another user's password; revoking existing JWTs; changing email or role on My Account.
 
+
+## Dependencies
+
+- Story #9: Page sections: title cards, Used By, MTS inbox, Compose (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
 ## References
 
 - EXPERIENCE — My Account IA, MFA panel, page sections

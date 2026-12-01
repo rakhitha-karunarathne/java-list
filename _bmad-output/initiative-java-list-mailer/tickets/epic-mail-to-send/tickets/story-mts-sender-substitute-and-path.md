@@ -8,6 +8,7 @@ after: [1, 2]
 hitl: false
 risk: high
 refined: true
+status: done
 ---
 
 # MTS sender-level Substitute From and Sending Path
@@ -53,6 +54,23 @@ Move **Substitute From** from per list-grant to **per authorized sender**. Add o
 - Must not change footer-per-list grants, auth/spam matrix, or Notice path.
 - Out: applying Substitute From as the SMTP From header if not already wired (domain gate + storage only unless already present).
 - Out: per-list substitute (removed).
+
+
+## Dependencies
+
+- Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
+- Story #2: From-domain Issues hold or notify (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- MtsAdminController GrantsBody.substituteFrom + sendingPathId
 
 ## References
 

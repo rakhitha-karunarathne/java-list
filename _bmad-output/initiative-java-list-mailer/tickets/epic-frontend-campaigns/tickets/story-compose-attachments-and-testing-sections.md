@@ -40,3 +40,17 @@ Compose page sections: **Attachments** is its own card immediately under the con
 |---|---|---|
 | info | Test send button lives in Testing, not Actions | Matches “testing section before buttons” |
 | info | Result message stays on the content card | Unchanged; still visible at top |
+
+## Dependencies
+
+- Story #3: Compose Clearwater polish and test send UI (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done

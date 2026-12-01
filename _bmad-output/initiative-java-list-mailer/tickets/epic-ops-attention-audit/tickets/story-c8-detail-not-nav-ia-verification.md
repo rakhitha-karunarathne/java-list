@@ -8,6 +8,7 @@ after: [2, 3]
 hitl: true
 risk: low
 refined: true
+status: todo
 ---
 
 # C8 detail-not-nav IA verification
@@ -65,6 +66,23 @@ Verify **C8 detail-not-nav** against Clearwater UX: **List**, **Member**, **Camp
 - Must not change: functional behavior of Ops Logs, Attention, or Audit—navigation placement only.
 - Must not redesign: Clearwater theme tokens or unrelated catalog flows.
 - Out: mobile drawer pixel-perfect polish unless it exposes detail-as-sidebar (epic Boundaries).
+
+
+## Dependencies
+
+- Story #2: Attention inbox by role (same epic)
+- Story #3: Append-only Audit with Campaign status events (same epic)
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `todo`_
+
+- No automated C8 detail-not-nav verification test found
+
+### Evidence
+
+- Sidebar exists but story asks for IA verification suite
 
 ## References
 

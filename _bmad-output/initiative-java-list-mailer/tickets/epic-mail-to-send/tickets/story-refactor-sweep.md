@@ -7,6 +7,7 @@ after: [1, 2, 3, 4, 5]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # Refactor sweep
@@ -51,6 +52,24 @@ Cleanup and consolidation across the Mail-to-send slice after stories 1–5 land
 - Attention highlighting and ops polish may remain epic-ops-attention-audit.
 - If a refactor would change acceptance criteria, split a new story instead of doing it here.
 
+
+## Dependencies
+
+- Story #1: MTS inbox mappings create Queued campaign tracer (same epic)
+- Story #2: From-domain Issues hold or notify (same epic)
+- Story #3: Auth spam DMARC outcome matrix (same epic)
+- Story #4: Drop log and global blocks (same epic)
+- Story #5: MTS Used By on catalog references (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from plan: done
 ## References
 
 - parent — _bmad-output/initiative-java-list-mailer/tickets/epic-mail-to-send/epic-mail-to-send.md

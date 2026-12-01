@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: low
 refined: true
+status: done
 ---
 
 # Parameters Admin page UI
@@ -38,6 +39,22 @@ Admin **Parameters** page: each key as stacked label → control → always-visi
 
 - No new Parameter keys.
 - Out: Users Security (story 4).
+
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Parameters admin UI present
 
 ## References
 

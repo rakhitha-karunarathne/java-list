@@ -8,6 +8,7 @@ after: [epic-frontend-shell]
 hitl: false
 risk: medium
 refined: true
+status: done
 ---
 
 # Sending paths and Footers index-detail UI
@@ -47,6 +48,22 @@ SPA indexes for **Sending paths** and **Footers** with row → detail; Used By l
 
 - APIs only: `/api/sending-paths/**`, `/api/footers/**`.
 - Out: Notice path (story 2); Bounce mailboxes (story 2).
+
+
+## Dependencies
+
+- External/ref: epic-frontend-shell
+
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Catalog frontend pages for paths/footers
 
 ## References
 

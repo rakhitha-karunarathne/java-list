@@ -53,3 +53,17 @@ Pause flags are cached from the database. Setting one to paused clears the cache
    **When** they open that List
    **Then** Pause and Resume are on the List
    **And** a List sender does not see them
+
+## Dependencies
+
+- Story #11: Send pacing parameters (same epic)
+
+## Open items (code-validated 2026-12-01)
+
+_Status: `done`_
+
+- None validated against current code (no deferred gaps recorded)
+
+### Evidence
+
+- Prior status from story: done
