@@ -12,3 +12,11 @@ mailer/src/main/resources/static/
 # graphify: local-only knowledge graph
 graphify-out/
 mailer/graphify-out/
+
+# AI skills / BMad runtime: install via skills.packages.json + scripts/setup-dev-skills.*
+.agents/skills/
+_bmad-output/
+_bmad/render/
+_bmad/scripts/
+_bmad/*/scripts/
+# keep _bmad/config.toml and _bmad/custom/ tracked

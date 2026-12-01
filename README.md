@@ -107,7 +107,22 @@ Uses `jdbc:mariadb://localhost:3306/mailer` by default.
 - [docs/user-guide.md](docs/user-guide.md) — how to use the operator UI  
 - [docs/deploy.md](docs/deploy.md) — HTTPS, secrets placement, Compose shapes, campaign E2E gate  
 - [docs/db-indexes.md](docs/db-indexes.md) — hot-path Flyway indexes (bounce correlate, joins)  
-- Planning / tickets under `_bmad-output/initiative-java-list-mailer/`
+- [docs/dev-environment.md](docs/dev-environment.md) — AI skills / Cursor bootstrap (not committed under `.agents/skills/`)  
+- Planning / tickets under `_bmad-output/` (local only; gitignored)
+
+### AI skills bootstrap (new machine)
+
+Skill trees are **not** in git. Manifest: `skills.packages.json`. Install:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup-dev-skills.ps1
+```
+
+```bash
+./scripts/setup-dev-skills.sh
+```
+
+Then ask the IDE for `bmad setup`. Details (including AI-readable steps): [docs/dev-environment.md](docs/dev-environment.md).
 
 ## License
 

@@ -1,3 +1,7 @@
+## Dev skills bootstrap
+
+Installed skill copies under `.agents/skills/` are gitignored. On a fresh checkout, read `docs/dev-environment.md` and run `scripts/setup-dev-skills.ps1` (Windows) or `scripts/setup-dev-skills.sh`, then `bmad setup`. Package list: `skills.packages.json`.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
