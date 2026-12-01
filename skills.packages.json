@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "description": "Portable skill packages for this repo. Installed copies live under .agents/skills/ (gitignored). Bootstrap with scripts/setup-dev-skills.(ps1|sh).",
+  "agents": ["cursor"],
+  "packages": [
+    {
+      "source": "bmad-code-org/BMAD-METHOD",
+      "fullDepth": true,
+      "note": "BMad core + method agents/workflows"
+    },
+    {
+      "source": "bmad-code-org/bmad-module-creative-intelligence-suite",
+      "note": "CIS agents and creative workflows"
+    },
+    {
+      "source": "bmad-code-org/bmad-method-test-architecture-enterprise",
+      "note": "TEA / test architecture skills"
+    },
+    {
+      "source": "bmad-code-org/bmad-method-wds-expansion",
+      "fullDepth": true,
+      "note": "WDS design skills, memory, sync"
+    },
+    {
+      "source": "bmad-code-org/bmad-builder",
+      "fullDepth": true,
+      "optional": true,
+      "note": "Module/agent/workflow builders; skipped if the package has no discoverable skills"
+    },
+    {
+      "source": "graphify-labs/graphify",
+      "note": "Required for AGENTS.md / .cursor graphify rules and hooks"
+    },
+    {
+      "source": "dietrichgebert/ponytail",
+      "note": "Lazy-senior coding skills; pairs with .cursor/rules/ponytail.mdc"
+    },
+    {
+      "source": "JuliusBrussee/caveman",
+      "skills": ["caveman"],
+      "note": "Terse reply mode only"
+    }
+  ],
+  "postInstall": [
+    "Ensure Node.js + npx are available (skills CLI).",
+    "Ensure uv is available (BMad setup scripts).",
+    "After packages install, run BMad setup so _bmad/ scripts are materialized: ask the AI 'bmad setup' or follow docs/dev-environment.md.",
+    "Install the graphify CLI if hooks should run: pip/uv tool install per graphify skill docs.",
+    "Do not commit .agents/skills/, _bmad/scripts/, _bmad/render/, or _bmad-output/."
+  ]
+}
